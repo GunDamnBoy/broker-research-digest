@@ -1,6 +1,46 @@
 {
  "days": [
   {
+   "date": "2026-10-25",
+   "week": "2026-W43",
+   "range": [
+    "2026-10-19",
+    "2026-10-25"
+   ],
+   "reports": 1,
+   "brokers": {
+    "Goldman Sachs": 1
+   },
+   "tags": [
+    "房地產",
+    "房貸",
+    "移民",
+    "美國",
+    "聯準會"
+   ],
+   "items": [
+    {
+     "slug": "2026-10-19-goldman-sachs-us-economics-analyst",
+     "broker": "Goldman Sachs",
+     "title": "US Economics Analyst: 2027 Housing Outlook: (Un)Affordability Starts to Bite",
+     "date": "2026-10-19",
+     "pages": 15,
+     "tags": [
+      "美國",
+      "房地產",
+      "房貸",
+      "聯準會",
+      "移民"
+     ],
+     "chars": 3533,
+     "headline": "房貸利率回升讓負擔能力壓過住宅短缺，2027 年美國房市活動再往下走",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    }
+   ],
+   "file": "data/2026-10-25.json"
+  },
+  {
    "date": "2026-10-11",
    "week": "2026-W41",
    "range": [
@@ -4113,7 +4153,7 @@
   }
  ],
  "title": "外資報告週摘",
- "updated": "2026-10-11T15:24:14+00:00",
- "updatedLabel": "10/11 23:24",
- "count": 14
+ "updated": "2026-12-01T07:34:01+00:00",
+ "updatedLabel": "12/1 15:34",
+ "count": 15
 }
