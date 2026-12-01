@@ -1,6 +1,311 @@
 {
  "days": [
   {
+   "date": "2026-11-15",
+   "week": "2026-W46",
+   "range": [
+    "2026-11-09",
+    "2026-11-15"
+   ],
+   "reports": 13,
+   "brokers": {
+    "Goldman Sachs": 13
+   },
+   "tags": [
+    "中國",
+    "中東",
+    "人工智慧",
+    "人民幣",
+    "俄羅斯",
+    "勞動市場",
+    "半導體",
+    "南非",
+    "印度",
+    "原油",
+    "原物料",
+    "台灣",
+    "國防",
+    "土耳其",
+    "墨西哥",
+    "天然氣",
+    "指數納入資格",
+    "新興市場",
+    "日圓",
+    "日本",
+    "日本銀行",
+    "期中選舉",
+    "柴油裂解價差",
+    "歐元",
+    "歐洲",
+    "法國",
+    "液化天然氣",
+    "煉油產能",
+    "經常帳",
+    "美元",
+    "美國",
+    "美國公債",
+    "美股",
+    "聯準會",
+    "英國",
+    "資料中心",
+    "通膨",
+    "銅",
+    "關稅",
+    "韓國",
+    "黃金"
+   ],
+   "items": [
+    {
+     "slug": "2026-11-15-goldman-sachs-us-economics-analyst",
+     "broker": "Goldman Sachs",
+     "title": "US Economics Analyst: 2027 US Outlook: The End of the Inflation Shocks",
+     "date": "2026-11-15",
+     "pages": 20,
+     "tags": [
+      "美國",
+      "通膨",
+      "聯準會",
+      "人工智慧",
+      "勞動市場",
+      "關稅"
+     ],
+     "chars": 3647,
+     "headline": "2027 年通膨衝擊全面退場：成長仍守 2.4%，核心 PCE 可望降到 2.4%",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-15-goldman-sachs-oil-analyst",
+     "broker": "Goldman Sachs",
+     "title": "Oil Analyst: 2027 Outlook: Adaptation",
+     "date": "2026-11-15",
+     "pages": 24,
+     "tags": [
+      "原油",
+      "中東",
+      "柴油裂解價差",
+      "煉油產能",
+      "俄羅斯",
+      "中國"
+     ],
+     "chars": 3641,
+     "headline": "荷莫茲沒有解封，油價仍會回落：市場適應的速度跑贏了戰爭，但成品油不會跟著正常化",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-15-goldman-sachs-em-asia-fx",
+     "broker": "Goldman Sachs",
+     "title": "EM Asia FX: Rates Views: 2027 Outlook - A Clearer Bullish Path",
+     "date": "2026-11-15",
+     "pages": 14,
+     "tags": [
+      "新興市場",
+      "韓國",
+      "印度",
+      "經常帳",
+      "指數納入資格",
+      "人民幣"
+     ],
+     "chars": 3885,
+     "headline": "能源轉跌、AI 訂單已鎖定，亞洲貨幣與債券在 2027 年終於有一條較清楚的多頭路徑",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-13-goldman-sachs-natural-gas-analyst",
+     "broker": "Goldman Sachs",
+     "title": "Natural Gas Analyst: 2027 Outlook: Higher Supply, Lower Prices",
+     "date": "2026-11-13",
+     "pages": 18,
+     "tags": [
+      "天然氣",
+      "液化天然氣",
+      "歐洲",
+      "美國",
+      "資料中心",
+      "中東"
+     ],
+     "chars": 3787,
+     "headline": "供給回升將壓低 2027 年全球天然氣價格，但美國的緊縮提前到 2028 年",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-13-goldman-sachs-europe-equity-strategy",
+     "broker": "Goldman Sachs",
+     "title": "Europe Equity Strategy: 2027 Outlook: Finding growth",
+     "date": "2026-11-13",
+     "pages": 15,
+     "tags": [
+      "歐洲",
+      "原油",
+      "天然氣",
+      "英國",
+      "法國",
+      "國防"
+     ],
+     "chars": 3719,
+     "headline": "歐股 2027 年只會溫和上漲，報酬要靠能源退燒與挑對成長股",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-13-goldman-sachs-em-equities",
+     "broker": "Goldman Sachs",
+     "title": "EM Equities: EM Equity 2027 Outlook: Slower Growth, Broader Gains",
+     "date": "2026-11-13",
+     "pages": 18,
+     "tags": [
+      "新興市場",
+      "人工智慧",
+      "印度",
+      "中國",
+      "台灣",
+      "墨西哥"
+     ],
+     "chars": 3634,
+     "headline": "新興市場獲利將從狂飆回落，但 2027 年的漲幅會從 AI 擴散出去",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-13-goldman-sachs-ceemea-economics-analyst",
+     "broker": "Goldman Sachs",
+     "title": "CEEMEA Economics Analyst: CEEMEA Outlook — Still Resilient, But Ready for Relief",
+     "date": "2026-11-13",
+     "pages": 25,
+     "tags": [
+      "新興市場",
+      "中東",
+      "通膨",
+      "原油",
+      "土耳其",
+      "南非"
+     ],
+     "chars": 3692,
+     "headline": "能源衝擊沒有壓垮 CEEMEA，市場對 2027 年緊縮的定價過頭了",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-13-goldman-sachs-2027-global-fx-outlook",
+     "broker": "Goldman Sachs",
+     "title": "2027 Global FX Outlook: Timing the Turn",
+     "date": "2026-11-13",
+     "pages": 44,
+     "tags": [
+      "美元",
+      "日圓",
+      "歐元",
+      "人民幣",
+      "人工智慧",
+      "日本銀行"
+     ],
+     "chars": 4806,
+     "headline": "美元的轉折在 2027 年下半，但轉折前還會再強一段",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-12-goldman-sachs-global-markets-outlook-2027",
+     "broker": "Goldman Sachs",
+     "title": "Global Markets Outlook 2027: Growing Pains",
+     "date": "2026-11-12",
+     "pages": 17,
+     "tags": [
+      "美國",
+      "美股",
+      "人工智慧",
+      "美國公債",
+      "美元",
+      "原油"
+     ],
+     "chars": 3802,
+     "headline": "AI 投資衝量見頂考驗的是市場而不是經濟，2027 年組合該加回債券與避險",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-12-goldman-sachs-global-equity-strategy",
+     "broker": "Goldman Sachs",
+     "title": "Global Equity Strategy: 2027 Outlook: Finding Value in Growth",
+     "date": "2026-11-12",
+     "pages": 20,
+     "tags": [
+      "美股",
+      "人工智慧",
+      "半導體",
+      "原油",
+      "日本",
+      "歐洲"
+     ],
+     "chars": 3740,
+     "headline": "獲利放緩已被股價消化，2027 年的價值反而藏在成長股裡",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-12-goldman-sachs-global-economics-analyst",
+     "broker": "Goldman Sachs",
+     "title": "Global Economics Analyst: Macro Outlook 2027: Steady Baseline, Downside Risks",
+     "date": "2026-11-12",
+     "pages": 30,
+     "tags": [
+      "美國",
+      "人工智慧",
+      "聯準會",
+      "通膨",
+      "原油",
+      "法國"
+     ],
+     "chars": 3540,
+     "headline": "2027 全球成長穩在 2.8%，但風險全往下偏，而 AI 投資見頂對市場的考驗大於對經濟",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-12-goldman-sachs-commodity-views",
+     "broker": "Goldman Sachs",
+     "title": "Commodity Views: 2027 Outlook: Adapting to Rough Waters",
+     "date": "2026-11-12",
+     "pages": 20,
+     "tags": [
+      "原物料",
+      "原油",
+      "天然氣",
+      "銅",
+      "黃金",
+      "中東"
+     ],
+     "chars": 3659,
+     "headline": "風險溢價退光的此刻，正是買原物料當避險的時點",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-11-goldman-sachs-us-economics-analyst",
+     "broker": "Goldman Sachs",
+     "title": "US Economics Analyst: 2027 Capex Outlook: How Much of an AI Boost?",
+     "date": "2026-11-11",
+     "pages": 14,
+     "tags": [
+      "美國",
+      "人工智慧",
+      "資料中心",
+      "半導體",
+      "期中選舉",
+      "原油"
+     ],
+     "chars": 3838,
+     "headline": "AI 明年仍把美國資本支出推上 8%，但官方 GDP 只看得到它的一小塊",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    }
+   ],
+   "file": "data/2026-11-15.json"
+  },
+  {
    "date": "2026-10-25",
    "week": "2026-W43",
    "range": [
@@ -4153,7 +4458,7 @@
   }
  ],
  "title": "外資報告週摘",
- "updated": "2026-12-01T07:34:01+00:00",
+ "updated": "2026-12-01T07:34:13+00:00",
  "updatedLabel": "12/1 15:34",
- "count": 15
+ "count": 16
 }
