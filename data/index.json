@@ -1,6 +1,94 @@
 {
  "days": [
   {
+   "date": "2026-11-29",
+   "week": "2026-W48",
+   "range": [
+    "2026-11-23",
+    "2026-11-29"
+   ],
+   "reports": 3,
+   "brokers": {
+    "Goldman Sachs": 3
+   },
+   "tags": [
+    "加拿大",
+    "加拿大央行",
+    "勞動市場",
+    "國防",
+    "央行溝通",
+    "希臘",
+    "房地產",
+    "歐洲",
+    "瑞典",
+    "瑞典央行",
+    "生產力",
+    "西班牙",
+    "財政政策",
+    "通膨",
+    "關稅"
+   ],
+   "items": [
+    {
+     "slug": "2026-11-25-goldman-sachs-european-daily",
+     "broker": "Goldman Sachs",
+     "title": "European Daily: Southern Europe—2027 Outlook: Strong Momentum, New Tests",
+     "date": "2026-11-25",
+     "pages": 12,
+     "tags": [
+      "歐洲",
+      "西班牙",
+      "希臘",
+      "財政政策",
+      "房地產",
+      "勞動市場"
+     ],
+     "chars": 3573,
+     "headline": "南歐 2027 仍會跑贏歐元區，但成長靠的是人頭而非效率，房價與技能錯配才是真考驗",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-24-goldman-sachs-european-daily",
+     "broker": "Goldman Sachs",
+     "title": "European Daily: Sweden—2027 Outlook: Outperforming Without Overheating",
+     "date": "2026-11-24",
+     "pages": 11,
+     "tags": [
+      "瑞典",
+      "瑞典央行",
+      "通膨",
+      "國防",
+      "生產力",
+      "財政政策"
+     ],
+     "chars": 3519,
+     "headline": "瑞典明年降速但不過熱，央行只需小幅升息到 2.5%，路徑低於市場定價",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-24-goldman-sachs-canada-in-focus",
+     "broker": "Goldman Sachs",
+     "title": "Canada in Focus: Canada Outlook 2027: So It's Hikes, Eh?",
+     "date": "2026-11-24",
+     "pages": 15,
+     "tags": [
+      "加拿大",
+      "加拿大央行",
+      "關稅",
+      "通膨",
+      "央行溝通"
+     ],
+     "chars": 3573,
+     "headline": "加拿大的數據不需要升息，央行還是會升：高盛預估 12 月與 4 月各升 25bp，終端利率停在 3.0%",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    }
+   ],
+   "file": "data/2026-11-29.json"
+  },
+  {
    "date": "2026-11-22",
    "week": "2026-W47",
    "range": [
@@ -4722,7 +4810,7 @@
   }
  ],
  "title": "外資報告週摘",
- "updated": "2026-12-01T07:34:25+00:00",
+ "updated": "2026-12-01T07:34:36+00:00",
  "updatedLabel": "12/1 15:34",
- "count": 17
+ "count": 18
 }
