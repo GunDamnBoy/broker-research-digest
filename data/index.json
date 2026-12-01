@@ -1,6 +1,270 @@
 {
  "days": [
   {
+   "date": "2026-11-22",
+   "week": "2026-W47",
+   "range": [
+    "2026-11-16",
+    "2026-11-22"
+   ],
+   "reports": 11,
+   "brokers": {
+    "Goldman Sachs": 11
+   },
+   "tags": [
+    "中國",
+    "主權債",
+    "亞股",
+    "人工智慧",
+    "人形機器人",
+    "併購",
+    "半導體",
+    "南非",
+    "印尼",
+    "印度",
+    "印度央行",
+    "原油",
+    "台灣",
+    "土耳其",
+    "墨西哥",
+    "房貸",
+    "投資級信用",
+    "新興市場",
+    "日本",
+    "日本銀行",
+    "日股",
+    "東南亞",
+    "槓桿貸款",
+    "歐洲",
+    "歐洲央行",
+    "殖利率曲線",
+    "泰國",
+    "生產力",
+    "經常帳",
+    "美國",
+    "美國公債",
+    "美股",
+    "聯準會",
+    "英國",
+    "資料中心",
+    "通膨",
+    "銀行股",
+    "關稅",
+    "電動車",
+    "黃金"
+   ],
+   "items": [
+    {
+     "slug": "2026-11-19-goldman-sachs-goal",
+     "broker": "Goldman Sachs",
+     "title": "GOAL: Global Opportunity Asset Locator: Outlook for 2027: Finding Balance Around Peak Growth",
+     "date": "2026-11-19",
+     "pages": 30,
+     "tags": [
+      "美國",
+      "美股",
+      "美國公債",
+      "投資級信用",
+      "人工智慧",
+      "聯準會"
+     ],
+     "chars": 3588,
+     "headline": "名目成長在 2027 年見頂，但牛市未必跟著結束：續偏多股票，改用公債來平衡",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-18-goldman-sachs-india-strategy",
+     "broker": "Goldman Sachs",
+     "title": "India Strategy: 2027 Outlook: A Clear AI Diversifier",
+     "date": "2026-11-18",
+     "pages": 13,
+     "tags": [
+      "印度",
+      "亞股",
+      "印度央行",
+      "人工智慧",
+      "銀行股"
+     ],
+     "chars": 3721,
+     "headline": "印度兩年落後已到極端，盈餘擴散加上外資空手，讓它成為 AI 交易之外最乾淨的分散標的",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-18-goldman-sachs-asia-economics-analyst",
+     "broker": "Goldman Sachs",
+     "title": "Asia Economics Analyst: ASEAN 2027 Outlook: Uneven AI gains, divergent policy paths",
+     "date": "2026-11-18",
+     "pages": 17,
+     "tags": [
+      "東南亞",
+      "人工智慧",
+      "原油",
+      "印尼",
+      "泰國",
+      "經常帳"
+     ],
+     "chars": 3622,
+     "headline": "AI 撐住東協科技出口國、油價回落給全區喘息，但 2027 年五國的成長與利率會各走各的",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-18-goldman-sachs-2027-mortgage-structured-products-outlook",
+     "broker": "Goldman Sachs",
+     "title": "2027 Mortgage & Structured Products Outlook: Carry Beckons, Fundamentals Anchor",
+     "date": "2026-11-18",
+     "pages": 50,
+     "tags": [
+      "美國",
+      "房貸",
+      "投資級信用",
+      "資料中心",
+      "聯準會"
+     ],
+     "chars": 4721,
+     "headline": "2027 年房貸與結構型商品值得拿利差，靠的是就業穩與供給縮，不是利率下行",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-18-goldman-sachs-2027-global-credit-outlook",
+     "broker": "Goldman Sachs",
+     "title": "2027 Global Credit Outlook: Fading Tailwinds and a Growing AI Divide",
+     "date": "2026-11-18",
+     "pages": 19,
+     "tags": [
+      "美國",
+      "歐洲",
+      "投資級信用",
+      "槓桿貸款",
+      "人工智慧",
+      "資料中心"
+     ],
+     "chars": 3888,
+     "headline": "2027 年信用利差只會溫和走寬，真正的分水嶺在 AI 發行人與其他所有人之間",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-17-goldman-sachs-em-market-outlook-2027",
+     "broker": "Goldman Sachs",
+     "title": "EM Market Outlook 2027: Diversified Gains, Fewer Bargains",
+     "date": "2026-11-17",
+     "pages": 23,
+     "tags": [
+      "新興市場",
+      "印度",
+      "墨西哥",
+      "南非",
+      "主權債",
+      "人工智慧"
+     ],
+     "chars": 3786,
+     "headline": "2027 年買新興市場不是因為便宜，而是買總經順風與分散的成長與收益來源",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-17-goldman-sachs-2027-us-equity-outlook",
+     "broker": "Goldman Sachs",
+     "title": "2027 US Equity Outlook: The beginning of the middle",
+     "date": "2026-11-17",
+     "pages": 32,
+     "tags": [
+      "美國",
+      "美股",
+      "人工智慧",
+      "半導體",
+      "生產力",
+      "聯準會"
+     ],
+     "chars": 4718,
+     "headline": "美股 2027 年還會漲，但漲幅要靠 AI 以外的獲利接棒，而接棒者還沒出現",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-16-goldman-sachs-precious-analyst",
+     "broker": "Goldman Sachs",
+     "title": "Precious Analyst: 2027 Outlook: It Is 2022 Again",
+     "date": "2026-11-16",
+     "pages": 22,
+     "tags": [
+      "黃金",
+      "聯準會",
+      "中國",
+      "土耳其",
+      "關稅",
+      "電動車"
+     ],
+     "chars": 3609,
+     "headline": "升息壓得住散戶、壓不住央行：金價2027年慢漲到4,650美元，真正的行情要等降息",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-16-goldman-sachs-japan-portfolio-strategy",
+     "broker": "Goldman Sachs",
+     "title": "Japan Portfolio Strategy: 2027 Outlook: Japan's new growth mindset",
+     "date": "2026-11-16",
+     "pages": 22,
+     "tags": [
+      "日本",
+      "日股",
+      "人工智慧",
+      "併購",
+      "人形機器人",
+      "日本銀行"
+     ],
+     "chars": 3634,
+     "headline": "日股2027年的漲勢會從AI與銀行擴散到有政策撐腰的AI周邊題材，再漲14%靠的是獲利而不是本益比",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-16-goldman-sachs-asia-views",
+     "broker": "Goldman Sachs",
+     "title": "Asia Views: 2027 Outlook: Moderating from the extremes",
+     "date": "2026-11-16",
+     "pages": 13,
+     "tags": [
+      "台灣",
+      "人工智慧",
+      "原油",
+      "中國",
+      "日本銀行",
+      "印度"
+     ],
+     "chars": 3562,
+     "headline": "2027 年亞洲從極端回歸：AI 與能源兩股衝擊同步退燒，區域成長仍健康而分化收斂",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-16-goldman-sachs-2027-global-rates-outlook",
+     "broker": "Goldman Sachs",
+     "title": "2027 Global Rates Outlook: A Better Buffer",
+     "date": "2026-11-16",
+     "pages": 22,
+     "tags": [
+      "美國公債",
+      "殖利率曲線",
+      "通膨",
+      "日本銀行",
+      "英國",
+      "歐洲央行"
+     ],
+     "chars": 3809,
+     "headline": "高殖利率起點就是債券的緩衝：2027 年報酬先靠票息，價格上漲要等通膨證據",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    }
+   ],
+   "file": "data/2026-11-22.json"
+  },
+  {
    "date": "2026-11-15",
    "week": "2026-W46",
    "range": [
@@ -4458,7 +4722,7 @@
   }
  ],
  "title": "外資報告週摘",
- "updated": "2026-12-01T07:34:13+00:00",
+ "updated": "2026-12-01T07:34:25+00:00",
  "updatedLabel": "12/1 15:34",
- "count": 16
+ "count": 17
 }
