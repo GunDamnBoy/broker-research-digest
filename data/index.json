@@ -403,13 +403,15 @@
     "2026-11-09",
     "2026-11-15"
    ],
-   "reports": 13,
+   "reports": 22,
    "brokers": {
-    "Goldman Sachs": 13
+    "Goldman Sachs": 22
    },
    "tags": [
     "中國",
+    "中國人民銀行",
     "中東",
+    "亞股",
     "人工智慧",
     "人民幣",
     "俄羅斯",
@@ -417,6 +419,8 @@
     "半導體",
     "南非",
     "印度",
+    "印度央行",
+    "印度盧比",
     "原油",
     "原物料",
     "台灣",
@@ -424,6 +428,10 @@
     "土耳其",
     "墨西哥",
     "天然氣",
+    "巴西",
+    "德國",
+    "房地產",
+    "拉丁美洲",
     "指數納入資格",
     "新興市場",
     "日圓",
@@ -433,9 +441,14 @@
     "柴油裂解價差",
     "歐元",
     "歐洲",
+    "歐洲央行",
     "法國",
+    "法國公債",
+    "消費",
     "液化天然氣",
+    "港股",
     "煉油產能",
+    "生產力",
     "經常帳",
     "美元",
     "美國",
@@ -443,10 +456,14 @@
     "美股",
     "聯準會",
     "英國",
+    "英格蘭銀行",
+    "財政政策",
     "資料中心",
+    "越南",
     "通膨",
     "銅",
     "關稅",
+    "阿根廷",
     "韓國",
     "黃金"
    ],
@@ -490,6 +507,25 @@
      "title_confident": true
     },
     {
+     "slug": "2026-11-15-goldman-sachs-european-economics-analyst",
+     "broker": "Goldman Sachs",
+     "title": "European Economics Analyst: UK Outlook 2027: Cyclical Headwinds, Strengthening Fundamentals",
+     "date": "2026-11-15",
+     "pages": 14,
+     "tags": [
+      "英國",
+      "英格蘭銀行",
+      "通膨",
+      "生產力",
+      "財政政策",
+      "人工智慧"
+     ],
+     "chars": 3595,
+     "headline": "英國經濟先熬過冬天的能源衝擊，2027 年下半年重新加速，英格蘭銀行升息幅度會比市場定價少",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
      "slug": "2026-11-15-goldman-sachs-em-asia-fx",
      "broker": "Goldman Sachs",
      "title": "EM Asia FX: Rates Views: 2027 Outlook - A Clearer Bullish Path",
@@ -509,6 +545,44 @@
      "title_confident": true
     },
     {
+     "slug": "2026-11-15-goldman-sachs-asia-economics-analyst",
+     "broker": "Goldman Sachs",
+     "title": "Asia Economics Analyst: India 2027 Outlook: Remarkable Resilience",
+     "date": "2026-11-15",
+     "pages": 17,
+     "tags": [
+      "印度",
+      "印度央行",
+      "通膨",
+      "印度盧比",
+      "經常帳",
+      "財政政策"
+     ],
+     "chars": 3945,
+     "headline": "印度撐過三重衝擊，2027 年成長只小幅降速，代價是央行還得再升息 75 個基點",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-14-goldman-sachs-asia-pacific-portfolio-strategy",
+     "broker": "Goldman Sachs",
+     "title": "Asia-Pacific Portfolio Strategy: 2027 Outlook: Constructive, but tempered",
+     "date": "2026-11-14",
+     "pages": 18,
+     "tags": [
+      "亞股",
+      "人工智慧",
+      "韓國",
+      "印度",
+      "台灣",
+      "港股"
+     ],
+     "chars": 4099,
+     "headline": "亞股 2027 年仍有 19% 報酬可期，但該把壓在 AI 硬體上的籌碼分一部分出去",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
      "slug": "2026-11-13-goldman-sachs-natural-gas-analyst",
      "broker": "Goldman Sachs",
      "title": "Natural Gas Analyst: 2027 Outlook: Higher Supply, Lower Prices",
@@ -524,6 +598,25 @@
      ],
      "chars": 3787,
      "headline": "供給回升將壓低 2027 年全球天然氣價格，但美國的緊縮提前到 2028 年",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-13-goldman-sachs-european-economics-analyst",
+     "broker": "Goldman Sachs",
+     "title": "European Economics Analyst: Euro Area 2027 Outlook: Resilience Put to the Test",
+     "date": "2026-11-13",
+     "pages": 16,
+     "tags": [
+      "歐洲",
+      "歐洲央行",
+      "通膨",
+      "法國",
+      "法國公債",
+      "財政政策"
+     ],
+     "chars": 3635,
+     "headline": "歐元區 2027 年成長將低於潛在水準，歐洲央行只剩最後一次升息，法國預算是最大的斷層",
      "title_source": "pdf_meta",
      "title_confident": true
     },
@@ -566,6 +659,25 @@
      "title_confident": true
     },
     {
+     "slug": "2026-11-13-goldman-sachs-china-2027-outlook",
+     "broker": "Goldman Sachs",
+     "title": "China 2027 Outlook: Less Drag, More Uncertainty",
+     "date": "2026-11-13",
+     "pages": 23,
+     "tags": [
+      "中國",
+      "房地產",
+      "財政政策",
+      "人民幣",
+      "中國人民銀行",
+      "經常帳"
+     ],
+     "chars": 3966,
+     "headline": "中國 2027 年 4.5% 的成長靠的是拖累變小而非政策轉向，真正升高的是政治與中美風險",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
      "slug": "2026-11-13-goldman-sachs-ceemea-economics-analyst",
      "broker": "Goldman Sachs",
      "title": "CEEMEA Economics Analyst: CEEMEA Outlook — Still Resilient, But Ready for Relief",
@@ -585,6 +697,25 @@
      "title_confident": true
     },
     {
+     "slug": "2026-11-13-goldman-sachs-asia-economics-analyst",
+     "broker": "Goldman Sachs",
+     "title": "Asia Economics Analyst: 2027 Macro Outlook: Still Strong, Still Uneven: AI Spillovers in Korea, Taiwan and Vietnam",
+     "date": "2026-11-13",
+     "pages": 18,
+     "tags": [
+      "韓國",
+      "台灣",
+      "越南",
+      "人工智慧",
+      "經常帳",
+      "通膨"
+     ],
+     "chars": 3638,
+     "headline": "AI 讓韓、台、越 2027 年續強，但只有台灣的內需真正接得住",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
      "slug": "2026-11-13-goldman-sachs-2027-global-fx-outlook",
      "broker": "Goldman Sachs",
      "title": "2027 Global FX Outlook: Timing the Turn",
@@ -600,6 +731,25 @@
      ],
      "chars": 4806,
      "headline": "美元的轉折在 2027 年下半，但轉折前還會再強一段",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-12-goldman-sachs-latin-america-economics-analyst",
+     "broker": "Goldman Sachs",
+     "title": "Latin America Economics Analyst: LatAm 2027 Macro Outlook: Slow Growth, Sticky Prices, Stretched Budgets",
+     "date": "2026-11-12",
+     "pages": 37,
+     "tags": [
+      "拉丁美洲",
+      "巴西",
+      "墨西哥",
+      "通膨",
+      "財政政策",
+      "阿根廷"
+     ],
+     "chars": 4657,
+     "headline": "拉美 2027 是 2026 的翻版：成長卡在 2% 以下、通膨黏著，財政是最大的軟肋",
      "title_source": "pdf_meta",
      "title_confident": true
     },
@@ -695,6 +845,43 @@
      ],
      "chars": 3838,
      "headline": "AI 明年仍把美國資本支出推上 8%，但官方 GDP 只看得到它的一小塊",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-11-goldman-sachs-european-economics-analyst",
+     "broker": "Goldman Sachs",
+     "title": "European Economics Analyst: Euro Area 2027 Consumer Outlook—Winter Bills, Delayed Chills",
+     "date": "2026-11-11",
+     "pages": 14,
+     "tags": [
+      "歐洲",
+      "消費",
+      "通膨",
+      "天然氣",
+      "德國"
+     ],
+     "chars": 3671,
+     "headline": "歐元區消費的能源帳單還沒真正寄到：今冬消費成長停在 0%，2027 年只長 0.7%",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-09-goldman-sachs-us-economics-analyst",
+     "broker": "Goldman Sachs",
+     "title": "US Economics Analyst: 2027 Consumer Outlook: Steady Through the Shocks",
+     "date": "2026-11-09",
+     "pages": 15,
+     "tags": [
+      "美國",
+      "消費",
+      "通膨",
+      "財政政策",
+      "美股",
+      "聯準會"
+     ],
+     "chars": 3795,
+     "headline": "美國消費撐過伊朗戰爭與能源衝擊，2027 年仍有 2.2%：高盛押注實質所得從 1.4% 加速到 2.3%",
      "title_source": "pdf_meta",
      "title_confident": true
     }
@@ -4854,7 +5041,7 @@
   }
  ],
  "title": "外資報告週摘",
- "updated": "2026-12-06T15:28:15+00:00",
- "updatedLabel": "12/6 23:28",
+ "updated": "2026-12-06T15:29:28+00:00",
+ "updatedLabel": "12/6 23:29",
  "count": 18
 }
