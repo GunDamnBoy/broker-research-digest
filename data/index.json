@@ -139,17 +139,20 @@
     "2026-11-16",
     "2026-11-22"
    ],
-   "reports": 11,
+   "reports": 21,
    "brokers": {
-    "Goldman Sachs": 11
+    "Goldman Sachs": 21
    },
    "tags": [
     "中國",
     "主權債",
     "亞股",
+    "人口老化",
     "人工智慧",
     "人形機器人",
     "併購",
+    "公司治理",
+    "勞動市場",
     "半導體",
     "南非",
     "印尼",
@@ -157,8 +160,12 @@
     "印度央行",
     "原油",
     "台灣",
+    "國防",
     "土耳其",
     "墨西哥",
+    "庫藏股",
+    "德國",
+    "房地產",
     "房貸",
     "投資級信用",
     "新興市場",
@@ -170,19 +177,32 @@
     "歐洲",
     "歐洲央行",
     "殖利率曲線",
+    "法國",
+    "法國公債",
     "泰國",
+    "港股",
+    "澳洲",
+    "澳洲央行",
     "生產力",
+    "礦業",
+    "紐西蘭",
     "經常帳",
     "美國",
     "美國公債",
     "美股",
+    "義大利",
+    "聯合政府",
     "聯準會",
     "英國",
+    "記憶體",
+    "財政政策",
     "資料中心",
     "通膨",
     "銀行股",
     "關稅",
+    "零售股",
     "電動車",
+    "韓國",
     "黃金"
    ],
    "items": [
@@ -206,6 +226,25 @@
      "title_confident": true
     },
     {
+     "slug": "2026-11-19-goldman-sachs-ceemea-economics-analyst",
+     "broker": "Goldman Sachs",
+     "title": "CEEMEA Economics Analyst: CEE-3 Inflation Outlook — Less Domestic Pressure, More External Pressure",
+     "date": "2026-11-19",
+     "pages": 15,
+     "tags": [
+      "新興市場",
+      "歐洲",
+      "通膨",
+      "勞動市場",
+      "主權債",
+      "南非"
+     ],
+     "chars": 3653,
+     "headline": "中東歐三國的通膨風險偏上，但市場押的升息還是太多",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
      "slug": "2026-11-18-goldman-sachs-india-strategy",
      "broker": "Goldman Sachs",
      "title": "India Strategy: 2027 Outlook: A Clear AI Diversifier",
@@ -220,6 +259,25 @@
      ],
      "chars": 3721,
      "headline": "印度兩年落後已到極端，盈餘擴散加上外資空手，讓它成為 AI 交易之外最乾淨的分散標的",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-18-goldman-sachs-european-daily",
+     "broker": "Goldman Sachs",
+     "title": "European Daily: Germany—2027 Outlook: Cyclically Strong, Structurally Capped",
+     "date": "2026-11-18",
+     "pages": 11,
+     "tags": [
+      "德國",
+      "財政政策",
+      "主權債",
+      "國防",
+      "人口老化",
+      "聯合政府"
+     ],
+     "chars": 3518,
+     "headline": "德國 2027 年還能長 1.0%，但那是財政撐出來的，結構面把天花板釘在 0.5%",
      "title_source": "pdf_meta",
      "title_confident": true
     },
@@ -276,6 +334,62 @@
      ],
      "chars": 3888,
      "headline": "2027 年信用利差只會溫和走寬，真正的分水嶺在 AI 發行人與其他所有人之間",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-17-goldman-sachs-taiwan-strategy",
+     "broker": "Goldman Sachs",
+     "title": "Taiwan Strategy: 2027 Outlook: Strong Earnings, but Volatility Temper Risk: Reward",
+     "date": "2026-11-17",
+     "pages": 17,
+     "tags": [
+      "台灣",
+      "人工智慧",
+      "半導體",
+      "亞股",
+      "韓國"
+     ],
+     "chars": 3551,
+     "headline": "台股獲利仍強、目標還有近兩成空間，但波動與 AI 集中度讓高盛不再超配台灣",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-17-goldman-sachs-korea-strategy",
+     "broker": "Goldman Sachs",
+     "title": "Korea Strategy: 2027 Equity Outlook: Deceleration Priced In: Resilient Growth Meets Deep Value",
+     "date": "2026-11-17",
+     "pages": 24,
+     "tags": [
+      "韓國",
+      "記憶體",
+      "半導體",
+      "公司治理",
+      "庫藏股",
+      "亞股"
+     ],
+     "chars": 3643,
+     "headline": "韓股已把記憶體獲利砍七成的左尾情境算進去，下修目標後仍是區域最大漲幅",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-17-goldman-sachs-european-daily",
+     "broker": "Goldman Sachs",
+     "title": "European Daily: Italy—2027 Outlook: Fading Tailwinds, Fiscal Crossroads",
+     "date": "2026-11-17",
+     "pages": 12,
+     "tags": [
+      "義大利",
+      "財政政策",
+      "主權債",
+      "生產力",
+      "聯合政府",
+      "歐洲"
+     ],
+     "chars": 3875,
+     "headline": "義大利 2027 年成長放緩到 0.5%，選舉大概率給得出多數，但給不出財政路徑",
      "title_source": "pdf_meta",
      "title_confident": true
     },
@@ -352,6 +466,97 @@
      ],
      "chars": 3634,
      "headline": "日股2027年的漲勢會從AI與銀行擴散到有政策撐腰的AI周邊題材，再漲14%靠的是獲利而不是本益比",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-16-goldman-sachs-japan-economics-analyst",
+     "broker": "Goldman Sachs",
+     "title": "Japan Economics Analyst: 2027 Japan Economic Outlook: Resilient Growth and Resurgent Inflation Drive Faster Rate Hikes",
+     "date": "2026-11-16",
+     "pages": 23,
+     "tags": [
+      "日本",
+      "日本銀行",
+      "通膨",
+      "財政政策",
+      "原油"
+     ],
+     "chars": 3671,
+     "headline": "油價補貼退場把日本通膨推過 3.5%，日銀將連升三碼到 2.0% 並停在那裡",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-16-goldman-sachs-european-daily",
+     "broker": "Goldman Sachs",
+     "title": "European Daily: France—2027 Outlook: Elections Year",
+     "date": "2026-11-16",
+     "pages": 14,
+     "tags": [
+      "法國",
+      "法國公債",
+      "財政政策",
+      "主權債",
+      "歐洲"
+     ],
+     "chars": 3557,
+     "headline": "法國明年幾乎零成長、赤字降不下來，而多數選舉結局只會讓法債繼續承壓",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-16-goldman-sachs-china-strategy",
+     "broker": "Goldman Sachs",
+     "title": "China Strategy: 2027 Outlook: A different game for AI; H-shares back to Overweight",
+     "date": "2026-11-16",
+     "pages": 29,
+     "tags": [
+      "中國",
+      "港股",
+      "人工智慧",
+      "半導體",
+      "聯準會"
+     ],
+     "chars": 3795,
+     "headline": "高盛把中國股市的押注從 A 股換到 H 股：獲利加速、估值在週期低點的是港股，AI 硬科技獲利放緩則會壓住 A 股",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-16-goldman-sachs-australia-and-new-zealand",
+     "broker": "Goldman Sachs",
+     "title": "Australia and New Zealand: ANZ Outlook 2027: Paying the RBA Speeding Ticket",
+     "date": "2026-11-16",
+     "pages": 20,
+     "tags": [
+      "澳洲",
+      "紐西蘭",
+      "澳洲央行",
+      "房地產",
+      "通膨",
+      "資料中心"
+     ],
+     "chars": 3672,
+     "headline": "澳洲正在為五次升息繳罰單，2027年成長跌到1.3%，但市場把澳紐兩邊的利率都押得太鷹",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-16-goldman-sachs-australia",
+     "broker": "Goldman Sachs",
+     "title": "Australia: Market Outlook: It will be easier in '27",
+     "date": "2026-11-16",
+     "pages": 20,
+     "tags": [
+      "澳洲",
+      "銀行股",
+      "礦業",
+      "零售股",
+      "澳洲央行"
+     ],
+     "chars": 3533,
+     "headline": "窄市場到頂，2027 年澳股的超額報酬將來自被利率壓扁的落後股補漲",
      "title_source": "pdf_meta",
      "title_confident": true
     },
@@ -5041,7 +5246,7 @@
   }
  ],
  "title": "外資報告週摘",
- "updated": "2026-12-06T15:29:28+00:00",
+ "updated": "2026-12-06T15:29:39+00:00",
  "updatedLabel": "12/6 23:29",
  "count": 18
 }
