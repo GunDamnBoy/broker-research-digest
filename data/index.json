@@ -7,11 +7,13 @@
     "2026-11-23",
     "2026-11-29"
    ],
-   "reports": 3,
+   "reports": 5,
    "brokers": {
-    "Goldman Sachs": 3
+    "Goldman Sachs": 5
    },
    "tags": [
+    "人口老化",
+    "人工智慧",
     "加拿大",
     "加拿大央行",
     "勞動市場",
@@ -20,15 +22,57 @@
     "希臘",
     "房地產",
     "歐洲",
+    "歐洲央行",
     "瑞典",
     "瑞典央行",
+    "瑞士",
+    "瑞士央行",
+    "瑞士法郎",
     "生產力",
+    "移民",
     "西班牙",
     "財政政策",
     "通膨",
     "關稅"
    ],
    "items": [
+    {
+     "slug": "2026-11-27-goldman-sachs-european-economics-analyst",
+     "broker": "Goldman Sachs",
+     "title": "European Economics Analyst: Euro Area 2027 Labour Market Outlook: Stall Speed",
+     "date": "2026-11-27",
+     "pages": 14,
+     "tags": [
+      "歐洲",
+      "勞動市場",
+      "歐洲央行",
+      "移民",
+      "人口老化",
+      "人工智慧"
+     ],
+     "chars": 3712,
+     "headline": "歐元區勞動市場進入失速：需求轉軟，但供給同步放緩，失業率只會小升到 6.6%",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-11-26-goldman-sachs-european-daily",
+     "broker": "Goldman Sachs",
+     "title": "European Daily: Switzerland—2027 Outlook: Growth Near Potential, Falling Inflation, a Patient SNB",
+     "date": "2026-11-26",
+     "pages": 10,
+     "tags": [
+      "瑞士",
+      "瑞士央行",
+      "通膨",
+      "瑞士法郎",
+      "歐洲"
+     ],
+     "chars": 2780,
+     "headline": "瑞士通膨明年會跌回 0.3%，央行可以守住 0% 利率，但近端升息機率已升到三成五",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
     {
      "slug": "2026-11-25-goldman-sachs-european-daily",
      "broker": "Goldman Sachs",
@@ -4810,7 +4854,7 @@
   }
  ],
  "title": "外資報告週摘",
- "updated": "2026-12-01T07:34:36+00:00",
- "updatedLabel": "12/1 15:34",
+ "updated": "2026-12-06T15:28:15+00:00",
+ "updatedLabel": "12/6 23:28",
  "count": 18
 }
