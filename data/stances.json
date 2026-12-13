@@ -1,8 +1,1712 @@
 {
- "updated": "2026-12-06T23:28:04+08:00",
+ "updated": "2026-12-13T23:23:36+08:00",
  "note": "原句是分析師說的，精華與圖是我們做的。到期日 = 報告日期 + 3 個月。",
- "count": 834,
+ "count": 898,
  "items": [
+  {
+   "id": "2026-12-11-nomura-1335040-1",
+   "week": "2026-W50",
+   "slug": "2026-12-11-nomura-1335040",
+   "broker": "Nomura",
+   "title": "Economic Insights: US: Monthly Inflation Monitor",
+   "title_source": "page_one",
+   "title_confident": true,
+   "date": "2026-12-11",
+   "due": "2027-03-11",
+   "filed": "2026-12-13",
+   "theme": "央行、利率與匯率",
+   "tags": [
+    "美國",
+    "聯準會",
+    "通膨",
+    "半導體",
+    "中古車"
+   ],
+   "quote": "We continued to expect the Fed to remain vigilant on inflation risks, delivering two additional 25bp rate hikes in January and March next year.",
+   "quote_zh": "我們仍預期聯準會對通膨風險保持警覺，明年 1 月與 3 月再各升息 25bp。",
+   "page": 3,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-11-nomura-1335040-2",
+   "week": "2026-W50",
+   "slug": "2026-12-11-nomura-1335040",
+   "broker": "Nomura",
+   "title": "Economic Insights: US: Monthly Inflation Monitor",
+   "title_source": "page_one",
+   "title_confident": true,
+   "date": "2026-12-11",
+   "due": "2027-03-11",
+   "filed": "2026-12-13",
+   "theme": "央行、利率與匯率",
+   "tags": [
+    "美國",
+    "聯準會",
+    "通膨",
+    "半導體",
+    "中古車"
+   ],
+   "quote": "Beyond November, we expect core PCE inflation to remain elevated for some time, keeping the y-o-y change above 3% through most of H1 next year.",
+   "quote_zh": "11 月之後，我們預期核心 PCE 通膨仍會在高檔停留一段時間，年增率在明年上半年多數時間高於 3%。",
+   "page": 6,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-11-nomura-1335040-3",
+   "week": "2026-W50",
+   "slug": "2026-12-11-nomura-1335040",
+   "broker": "Nomura",
+   "title": "Economic Insights: US: Monthly Inflation Monitor",
+   "title_source": "page_one",
+   "title_confident": true,
+   "date": "2026-12-11",
+   "due": "2027-03-11",
+   "filed": "2026-12-13",
+   "theme": "央行、利率與匯率",
+   "tags": [
+    "美國",
+    "聯準會",
+    "通膨",
+    "半導體",
+    "中古車"
+   ],
+   "quote": "We believe that the 4.3% advance in lodging-away-from-home prices is not sustainable and given its mean-reverting nature, we will likely see some payback in coming months.",
+   "quote_zh": "我們認為旅館住宿價格 4.3% 的漲幅無法持續，考量其均值回歸特性，未來幾個月可能出現回吐。",
+   "page": 2,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-11-nomura-1335040-4",
+   "week": "2026-W50",
+   "slug": "2026-12-11-nomura-1335040",
+   "broker": "Nomura",
+   "title": "Economic Insights: US: Monthly Inflation Monitor",
+   "title_source": "page_one",
+   "title_confident": true,
+   "date": "2026-12-11",
+   "due": "2027-03-11",
+   "filed": "2026-12-13",
+   "theme": "AI 與半導體",
+   "tags": [
+    "美國",
+    "聯準會",
+    "通膨",
+    "半導體",
+    "中古車"
+   ],
+   "quote": "continued shortages of semiconductors point to further increase in prices of semiconductor-heavy items",
+   "quote_zh": "半導體持續短缺，指向半導體含量高的品項價格將進一步上漲。",
+   "page": 5,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-11-goldman-sachs-china-1",
+   "week": "2026-W50",
+   "slug": "2026-12-11-goldman-sachs-china",
+   "broker": "Goldman Sachs",
+   "title": "China: CEWC emphasizes risk prevention and points to continued fiscal consolidation",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-11",
+   "due": "2027-03-11",
+   "filed": "2026-12-13",
+   "theme": "中國",
+   "tags": [
+    "中國",
+    "財政政策",
+    "地方政府債",
+    "房地產",
+    "消費",
+    "人民幣"
+   ],
+   "quote": "In our view, the CEWC signals policy priorities of risk control and maintaining stability in a politically important year.",
+   "quote_zh": "我們認為，這次中央經濟工作會議顯示，在政治上重要的一年，政策優先順序是控制風險與維持穩定。",
+   "page": 3,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-11-goldman-sachs-china-2",
+   "week": "2026-W50",
+   "slug": "2026-12-11-goldman-sachs-china",
+   "broker": "Goldman Sachs",
+   "title": "China: CEWC emphasizes risk prevention and points to continued fiscal consolidation",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-11",
+   "due": "2027-03-11",
+   "filed": "2026-12-13",
+   "theme": "中國",
+   "tags": [
+    "中國",
+    "財政政策",
+    "地方政府債",
+    "房地產",
+    "消費",
+    "人民幣"
+   ],
+   "quote": "the language on fiscal policies point to continued fiscal consolidation, in line with our baseline forecast",
+   "quote_zh": "財政政策的措辭指向持續的財政整頓，與我們的基準預測一致。",
+   "page": 3,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-11-goldman-sachs-china-3",
+   "week": "2026-W50",
+   "slug": "2026-12-11-goldman-sachs-china",
+   "broker": "Goldman Sachs",
+   "title": "China: CEWC emphasizes risk prevention and points to continued fiscal consolidation",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-11",
+   "due": "2027-03-11",
+   "filed": "2026-12-13",
+   "theme": "中國",
+   "tags": [
+    "中國",
+    "財政政策",
+    "地方政府債",
+    "房地產",
+    "消費",
+    "人民幣"
+   ],
+   "quote": "the official fiscal deficit target will stay at 4% of GDP, as in 2025 and 2026",
+   "quote_zh": "官方財政赤字目標將維持在 GDP 的 4%，與 2025 及 2026 年相同。",
+   "page": 3,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-11-goldman-sachs-china-4",
+   "week": "2026-W50",
+   "slug": "2026-12-11-goldman-sachs-china",
+   "broker": "Goldman Sachs",
+   "title": "China: CEWC emphasizes risk prevention and points to continued fiscal consolidation",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-11",
+   "due": "2027-03-11",
+   "filed": "2026-12-13",
+   "theme": "央行、利率與匯率",
+   "tags": [
+    "中國",
+    "財政政策",
+    "地方政府債",
+    "房地產",
+    "消費",
+    "人民幣"
+   ],
+   "quote": "this is the first time it has appeared in a CEWC readout since 2014",
+   "quote_zh": "（人民幣國際化）這是 2014 年以來首次出現在中央經濟工作會議通稿中。",
+   "page": 3,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-11-citi-citipoint-asia-1",
+   "week": "2026-W50",
+   "slug": "2026-12-11-citi-citipoint-asia",
+   "broker": "Citi",
+   "title": "Asia Trading Strategies",
+   "title_source": "page_one",
+   "title_confident": true,
+   "date": "2026-12-11",
+   "due": "2027-03-11",
+   "filed": "2026-12-13",
+   "theme": "美股與財報",
+   "tags": [
+    "美股",
+    "亞股",
+    "財政政策",
+    "印度",
+    "日股",
+    "台灣"
+   ],
+   "quote": "This framework is suggesting that, at the moment, owning SPX currently is more attractive than NDX.",
+   "quote_zh": "這個框架顯示，此刻持有標普 500 比持有那斯達克 100 更有吸引力。",
+   "page": 1,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-11-citi-citipoint-asia-2",
+   "week": "2026-W50",
+   "slug": "2026-12-11-citi-citipoint-asia",
+   "broker": "Citi",
+   "title": "Asia Trading Strategies",
+   "title_source": "page_one",
+   "title_confident": true,
+   "date": "2026-12-11",
+   "due": "2027-03-11",
+   "filed": "2026-12-13",
+   "theme": "亞太（韓國、印度、東南亞）",
+   "tags": [
+    "美股",
+    "亞股",
+    "財政政策",
+    "印度",
+    "日股",
+    "台灣"
+   ],
+   "quote": "Within Asia there is a preference for India and Hong Kong over North Asia which is still seen as overvalued especially Japan and Taiwan.",
+   "quote_zh": "在亞洲內部，偏好印度與香港勝過北亞；北亞仍被視為高估，日本與台灣尤其如此。",
+   "page": 6,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-11-citi-citipoint-asia-3",
+   "week": "2026-W50",
+   "slug": "2026-12-11-citi-citipoint-asia",
+   "broker": "Citi",
+   "title": "Asia Trading Strategies",
+   "title_source": "page_one",
+   "title_confident": true,
+   "date": "2026-12-11",
+   "due": "2027-03-11",
+   "filed": "2026-12-13",
+   "theme": "日本",
+   "tags": [
+    "美股",
+    "亞股",
+    "財政政策",
+    "印度",
+    "日股",
+    "台灣"
+   ],
+   "quote": "Japan and Taiwan continue to look unattractive. The macro framework remains wary of these North Asian reflation markets.",
+   "quote_zh": "日本與台灣仍不吸引人，總經框架對這些北亞再通膨市場保持戒心。",
+   "page": 8,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-11-citi-citipoint-asia-4",
+   "week": "2026-W50",
+   "slug": "2026-12-11-citi-citipoint-asia",
+   "broker": "Citi",
+   "title": "Asia Trading Strategies",
+   "title_source": "page_one",
+   "title_confident": true,
+   "date": "2026-12-11",
+   "due": "2027-03-11",
+   "filed": "2026-12-13",
+   "theme": "美國政治與政策",
+   "tags": [
+    "美股",
+    "亞股",
+    "財政政策",
+    "印度",
+    "日股",
+    "台灣"
+   ],
+   "quote": "In the near term a key risk is the possible US Government shutdown on Friday night.",
+   "quote_zh": "近期的關鍵風險是週五晚間可能發生的美國政府停擺。",
+   "page": 10,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-nomura-1334953-1",
+   "week": "2026-W50",
+   "slug": "2026-12-10-nomura-1334953",
+   "broker": "Nomura",
+   "title": "ANCHOR REPORT: Malaysia equity strategy – 2027F outlook: choppy",
+   "title_source": "page_one",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "亞太（韓國、印度、東南亞）",
+   "tags": [
+    "馬來西亞",
+    "東南亞",
+    "新興市場",
+    "資料中心",
+    "聯合政府",
+    "銀行股"
+   ],
+   "quote": "However, we enter 2027 with a cautious equity market view given the weak liquidity backdrop and potential election-related uncertainty in 2H27.",
+   "quote_zh": "不過，鑑於流動性疲弱與 2027 年下半年可能出現的選舉不確定性，我們以謹慎的股市觀點進入 2027 年。",
+   "page": 14,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-nomura-1334953-2",
+   "week": "2026-W50",
+   "slug": "2026-12-10-nomura-1334953",
+   "broker": "Nomura",
+   "title": "ANCHOR REPORT: Malaysia equity strategy – 2027F outlook: choppy",
+   "title_source": "page_one",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "AI 與半導體",
+   "tags": [
+    "馬來西亞",
+    "東南亞",
+    "新興市場",
+    "資料中心",
+    "聯合政府",
+    "銀行股"
+   ],
+   "quote": "In spite of an intact US hyperscaler pipeline, we think order-book-driven DC stocks could trade sideways in 1H27F as orderbook growth stalls.",
+   "quote_zh": "儘管美國雲端巨頭的管線完好，我們認為由訂單驅動的資料中心股在 2027 年上半年可能因訂單成長停滯而橫盤。",
+   "page": 11,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-nomura-1334953-3",
+   "week": "2026-W50",
+   "slug": "2026-12-10-nomura-1334953",
+   "broker": "Nomura",
+   "title": "ANCHOR REPORT: Malaysia equity strategy – 2027F outlook: choppy",
+   "title_source": "page_one",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "亞太（韓國、印度、東南亞）",
+   "tags": [
+    "馬來西亞",
+    "東南亞",
+    "新興市場",
+    "資料中心",
+    "聯合政府",
+    "銀行股"
+   ],
+   "quote": "In our view, this shift could reduce the support EPF provides to domestic equities should the fund proceed with rebalancing its strategic asset allocation in 2027.",
+   "quote_zh": "我們認為，若公積金局在 2027 年著手再平衡其策略性資產配置，這項轉變可能削弱它對本地股市的支撐。",
+   "page": 6,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-nomura-1334953-4",
+   "week": "2026-W50",
+   "slug": "2026-12-10-nomura-1334953",
+   "broker": "Nomura",
+   "title": "ANCHOR REPORT: Malaysia equity strategy – 2027F outlook: choppy",
+   "title_source": "page_one",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "央行、利率與匯率",
+   "tags": [
+    "馬來西亞",
+    "東南亞",
+    "新興市場",
+    "資料中心",
+    "聯合政府",
+    "銀行股"
+   ],
+   "quote": "Our economists team reiterated its forecast for BNM to hike its policy rate by 25bp to 3.00% in 1Q27F, more likely at its next MPC meeting in January than in March.",
+   "quote_zh": "我們的經濟團隊重申，預期馬來西亞央行在 2027 年第一季將政策利率調升 25 個基點至 3.00%，在 1 月會議的可能性高於 3 月。",
+   "page": 19,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-nomura-1334934-1",
+   "week": "2026-W50",
+   "slug": "2026-12-10-nomura-1334934",
+   "broker": "Nomura",
+   "title": "BOJ Watch: December Monetary Policy Meeting preview",
+   "title_source": "page_one",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "日本",
+   "tags": [
+    "日本",
+    "日本銀行",
+    "日圓",
+    "聯準會",
+    "前瞻指引",
+    "通膨"
+   ],
+   "quote": "We expect the BOJ to raise its policy rate (uncollateralized overnight call rate) from 1.25%\nto 1.50% at its Monetary Policy Meeting (MPM) on 17–18 December.",
+   "quote_zh": "我們預期日銀將在 12 月 17–18 日的貨幣政策會議上，把政策利率（無擔保隔夜拆款利率）從 1.25% 調升至 1.50%。",
+   "page": 1,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-nomura-1334934-2",
+   "week": "2026-W50",
+   "slug": "2026-12-10-nomura-1334934",
+   "broker": "Nomura",
+   "title": "BOJ Watch: December Monetary Policy Meeting preview",
+   "title_source": "page_one",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "央行、利率與匯率",
+   "tags": [
+    "日本",
+    "日本銀行",
+    "日圓",
+    "聯準會",
+    "前瞻指引",
+    "通膨"
+   ],
+   "quote": "Accordingly, Governor Ueda is unlikely to signal a tightening stance aggressive enough to\n  match the Fed’s.",
+   "quote_zh": "因此，植田總裁不太可能發出積極到足以跟上聯準會的緊縮訊號。",
+   "page": 2,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-nomura-1334934-3",
+   "week": "2026-W50",
+   "slug": "2026-12-10-nomura-1334934",
+   "broker": "Nomura",
+   "title": "BOJ Watch: December Monetary Policy Meeting preview",
+   "title_source": "page_one",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "日本",
+   "tags": [
+    "日本",
+    "日本銀行",
+    "日圓",
+    "聯準會",
+    "前瞻指引",
+    "通膨"
+   ],
+   "quote": "we expect the BOJ to continue raising rates\n  roughly once every three months and move relatively quickly toward 1.75%",
+   "quote_zh": "我們預期日銀會大約每三個月升息一次，並相對快速地走向 1.75%。",
+   "page": 3,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-nomura-1334932-1",
+   "week": "2026-W50",
+   "slug": "2026-12-10-nomura-1334932",
+   "broker": "Nomura",
+   "title": "Global Macro Outlook 2027: Navigating the fogs of war and AI",
+   "title_source": "page_one",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "央行、利率與匯率",
+   "tags": [
+    "美國",
+    "聯準會",
+    "人工智慧",
+    "原油",
+    "中國",
+    "日本銀行"
+   ],
+   "quote": "our base case is US growth stays above-trend, core inflation is sticky at 3%, and the Fed hikes in January and March",
+   "quote_zh": "我們的基本情境是美國成長維持高於趨勢、核心通膨黏在 3%，聯準會在 1 月與 3 月升息。",
+   "page": 1,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-nomura-1334932-2",
+   "week": "2026-W50",
+   "slug": "2026-12-10-nomura-1334932",
+   "broker": "Nomura",
+   "title": "Global Macro Outlook 2027: Navigating the fogs of war and AI",
+   "title_source": "page_one",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "AI 與半導體",
+   "tags": [
+    "美國",
+    "聯準會",
+    "人工智慧",
+    "原油",
+    "中國",
+    "日本銀行"
+   ],
+   "quote": "AI-led investment therefore remains a powerful driver of the global economy.",
+   "quote_zh": "因此，AI 帶動的投資仍是全球經濟的強力引擎。",
+   "page": 6,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-nomura-1334932-3",
+   "week": "2026-W50",
+   "slug": "2026-12-10-nomura-1334932",
+   "broker": "Nomura",
+   "title": "Global Macro Outlook 2027: Navigating the fogs of war and AI",
+   "title_source": "page_one",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "中國",
+   "tags": [
+    "美國",
+    "聯準會",
+    "人工智慧",
+    "原油",
+    "中國",
+    "日本銀行"
+   ],
+   "quote": "China’s growth disappoints at 4% and inflation falls back to near 0%.",
+   "quote_zh": "中國成長以 4% 令人失望，通膨回落到接近 0%。",
+   "page": 1,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-nomura-1334932-4",
+   "week": "2026-W50",
+   "slug": "2026-12-10-nomura-1334932",
+   "broker": "Nomura",
+   "title": "Global Macro Outlook 2027: Navigating the fogs of war and AI",
+   "title_source": "page_one",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "日本",
+   "tags": [
+    "美國",
+    "聯準會",
+    "人工智慧",
+    "原油",
+    "中國",
+    "日本銀行"
+   ],
+   "quote": "In Japan, we judge the government will have more room for sustainable fiscal expansion, while the BOJ will have less room to raise rates",
+   "quote_zh": "在日本，我們判斷政府將有更多可持續的財政擴張空間，而日本銀行的升息空間則較小。",
+   "page": 8,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-nomura-1334932-5",
+   "week": "2026-W50",
+   "slug": "2026-12-10-nomura-1334932",
+   "broker": "Nomura",
+   "title": "Global Macro Outlook 2027: Navigating the fogs of war and AI",
+   "title_source": "page_one",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "能源與原物料",
+   "tags": [
+    "美國",
+    "聯準會",
+    "人工智慧",
+    "原油",
+    "中國",
+    "日本銀行"
+   ],
+   "quote": "with Brent falling to an average of $84/bbl in 2027, which could reflect a peaceful resolution in the Middle East",
+   "quote_zh": "布蘭特油價 2027 年平均降到每桶 84 美元，這可能反映中東和平落幕。",
+   "page": 6,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-goldman-sachs-usa-1",
+   "week": "2026-W50",
+   "slug": "2026-12-10-goldman-sachs-usa",
+   "broker": "Goldman Sachs",
+   "title": "USA: Core CPI Somewhat Above Expectations but PCE-Relevant Components on Net in Line With Our Prior Expectations; Estimating 0.18% for Novem",
+   "title_source": "pdf_meta",
+   "title_confident": false,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "央行、利率與匯率",
+   "tags": [
+    "美國",
+    "通膨",
+    "聯準會",
+    "醫療費用"
+   ],
+   "quote": "Following today’s CPI report, we continue to expect that the FOMC will deliver a third and final hike in March.",
+   "quote_zh": "在今天的 CPI 報告之後，我們仍預期 FOMC 將在 3 月進行第三次、也是最後一次升息。",
+   "page": 2,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-goldman-sachs-usa-2",
+   "week": "2026-W50",
+   "slug": "2026-12-10-goldman-sachs-usa",
+   "broker": "Goldman Sachs",
+   "title": "USA: Core CPI Somewhat Above Expectations but PCE-Relevant Components on Net in Line With Our Prior Expectations; Estimating 0.18% for Novem",
+   "title_source": "pdf_meta",
+   "title_confident": false,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "央行、利率與匯率",
+   "tags": [
+    "美國",
+    "通膨",
+    "聯準會",
+    "醫療費用"
+   ],
+   "quote": "The upside surprise was largely driven by a firmer-than-expected reading (+4.3% month-over-month) in the hotels category, which has been particularly volatile this year.",
+   "quote_zh": "高於預期的部分主要來自旅館類別讀數比預期強（月增 4.3%），而這個類別今年波動特別大。",
+   "page": 1,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-goldman-sachs-usa-3",
+   "week": "2026-W50",
+   "slug": "2026-12-10-goldman-sachs-usa",
+   "broker": "Goldman Sachs",
+   "title": "USA: Core CPI Somewhat Above Expectations but PCE-Relevant Components on Net in Line With Our Prior Expectations; Estimating 0.18% for Novem",
+   "title_source": "pdf_meta",
+   "title_confident": false,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "央行、利率與匯率",
+   "tags": [
+    "美國",
+    "通膨",
+    "聯準會",
+    "醫療費用"
+   ],
+   "quote": "the health insurance category should decline by a roughly similar magnitude each month through the March report",
+   "quote_zh": "健康保險類別在 3 月的報告之前，應會每個月以大致相近的幅度下跌。",
+   "page": 1,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-goldman-sachs-commodity-analyst-1",
+   "week": "2026-W50",
+   "slug": "2026-12-10-goldman-sachs-commodity-analyst",
+   "broker": "Goldman Sachs",
+   "title": "Commodity Analyst: Energy Supply Adaptation Outweighs Attacks (For Now)",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "能源與原物料",
+   "tags": [
+    "中東",
+    "原油",
+    "液化天然氣",
+    "煉油產能",
+    "荷莫茲海峽"
+   ],
+   "quote": "Our model’s estimates for export supply adaptation over time support our base case of price moderation in 2027.",
+   "quote_zh": "我們的模型對出口供應隨時間適應的估計，支持我們 2027 年價格回落的基準情境。",
+   "page": 4,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-goldman-sachs-commodity-analyst-2",
+   "week": "2026-W50",
+   "slug": "2026-12-10-goldman-sachs-commodity-analyst",
+   "broker": "Goldman Sachs",
+   "title": "Commodity Analyst: Energy Supply Adaptation Outweighs Attacks (For Now)",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "地緣政治（中東與戰事）",
+   "tags": [
+    "中東",
+    "原油",
+    "液化天然氣",
+    "煉油產能",
+    "荷莫茲海峽"
+   ],
+   "quote": "However, we continue to see upside risks to our price base case given possible military escalation in the Persian Gulf.",
+   "quote_zh": "不過，考量波斯灣可能出現軍事升級，我們仍認為價格基準情境存在上行風險。",
+   "page": 4,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-goldman-sachs-commodity-analyst-3",
+   "week": "2026-W50",
+   "slug": "2026-12-10-goldman-sachs-commodity-analyst",
+   "broker": "Goldman Sachs",
+   "title": "Commodity Analyst: Energy Supply Adaptation Outweighs Attacks (For Now)",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "能源與原物料",
+   "tags": [
+    "中東",
+    "原油",
+    "液化天然氣",
+    "煉油產能",
+    "荷莫茲海峽"
+   ],
+   "quote": "LNG exports will likely be capped near 83% of 2025 levels until Qatar’s expansion projects start to come online next year",
+   "quote_zh": "在卡達擴建案明年開始上線之前，LNG 出口可能被限制在 2025 年水準的 83% 附近。",
+   "page": 4,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-goldman-sachs-americas-banks-1",
+   "week": "2026-W50",
+   "slug": "2026-12-10-goldman-sachs-americas-banks",
+   "broker": "Goldman Sachs",
+   "title": "Americas Banks: Regional: Agencies release finalized Basel III reproposal - impact to capital largely unchanged",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "金融、併購與企業",
+   "tags": [
+    "美國",
+    "銀行股",
+    "監理",
+    "巴塞爾協定",
+    "資本適足率",
+    "房貸"
+   ],
+   "quote": "remain constructive for the regional banks and card issuers given:",
+   "quote_zh": "最終規則對區域銀行與發卡機構仍然是正面的，理由如下：",
+   "page": 1,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-goldman-sachs-americas-banks-2",
+   "week": "2026-W50",
+   "slug": "2026-12-10-goldman-sachs-americas-banks",
+   "broker": "Goldman Sachs",
+   "title": "Americas Banks: Regional: Agencies release finalized Basel III reproposal - impact to capital largely unchanged",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "美國政治與政策",
+   "tags": [
+    "美國",
+    "銀行股",
+    "監理",
+    "巴塞爾協定",
+    "資本適足率",
+    "房貸"
+   ],
+   "quote": "the finalized rules anticipates ~6.7% of RWA relief related to the revised",
+   "quote_zh": "最終規則預估，修訂後的（標準法）將帶來約 6.7% 的風險性資產減免。",
+   "page": 1,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-goldman-sachs-americas-banks-3",
+   "week": "2026-W50",
+   "slug": "2026-12-10-goldman-sachs-americas-banks",
+   "broker": "Goldman Sachs",
+   "title": "Americas Banks: Regional: Agencies release finalized Basel III reproposal - impact to capital largely unchanged",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "金融、併購與企業",
+   "tags": [
+    "美國",
+    "銀行股",
+    "監理",
+    "巴塞爾協定",
+    "資本適足率",
+    "房貸"
+   ],
+   "quote": "a meaningful portion of the securities AOCI should decline through the next 5 years which along with the longer phase-in timeline is likely to be a net positive for capital deployment.",
+   "quote_zh": "證券 AOCI 有相當一部分應會在未來五年消退，加上較長的分階段納入期，對資本運用可能是淨正面。",
+   "page": 4,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-citi-us-economics-1",
+   "week": "2026-W50",
+   "slug": "2026-12-10-citi-us-economics",
+   "broker": "Citi",
+   "title": "US Economics: Details of November CPI favorable for slowing inflation",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "央行、利率與匯率",
+   "tags": [
+    "美國",
+    "通膨",
+    "聯準會",
+    "房地產",
+    "前瞻指引"
+   ],
+   "quote": "Fed officials are still likely to raise rates again in January",
+   "quote_zh": "聯準會官員仍可能在一月再度升息。",
+   "page": 2,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-citi-us-economics-2",
+   "week": "2026-W50",
+   "slug": "2026-12-10-citi-us-economics",
+   "broker": "Citi",
+   "title": "US Economics: Details of November CPI favorable for slowing inflation",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "央行、利率與匯率",
+   "tags": [
+    "美國",
+    "通膨",
+    "聯準會",
+    "房地產",
+    "前瞻指引"
+   ],
+   "quote": "expect clearer slowing in inflation (including core PCE) by the middle of 2027",
+   "quote_zh": "預期到 2027 年年中，通膨（包括核心 PCE）會更清楚地放緩。",
+   "page": 2,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-citi-us-economics-3",
+   "week": "2026-W50",
+   "slug": "2026-12-10-citi-us-economics",
+   "broker": "Citi",
+   "title": "US Economics: Details of November CPI favorable for slowing inflation",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "央行、利率與匯率",
+   "tags": [
+    "美國",
+    "通膨",
+    "聯準會",
+    "房地產",
+    "前瞻指引"
+   ],
+   "quote": "The most encouraging detail of November CPI to us was a clearer slowing in shelter inflation, namely owners’ equivalent rent.",
+   "quote_zh": "對我們來說，十一月 CPI 最令人鼓舞的細節是住房通膨更明顯放緩，也就是自有住宅等值租金。",
+   "page": 2,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-10-citi-us-economics-4",
+   "week": "2026-W50",
+   "slug": "2026-12-10-citi-us-economics",
+   "broker": "Citi",
+   "title": "US Economics: Details of November CPI favorable for slowing inflation",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-10",
+   "due": "2027-03-10",
+   "filed": "2026-12-13",
+   "theme": "能源與原物料",
+   "tags": [
+    "美國",
+    "通膨",
+    "聯準會",
+    "房地產",
+    "前瞻指引"
+   ],
+   "quote": "We do not see evidence that higher energy costs are pushing up goods prices more broadly.",
+   "quote_zh": "我們沒有看到較高的能源成本更廣泛地推升商品價格的證據。",
+   "page": 2,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-us-daily-1",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-us-daily",
+   "broker": "Goldman Sachs",
+   "title": "US Daily: December FOMC Recap: Hawkish Dots, but the Pace Is Still an Open Question",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "央行、利率與匯率",
+   "tags": [
+    "美國",
+    "聯準會",
+    "點陣圖",
+    "通膨",
+    "央行溝通"
+   ],
+   "quote": "We have not changed our forecast that the FOMC will deliver a third and final hike in March, but tomorrow’s November CPI release will be a key test.",
+   "quote_zh": "我們沒有改變 FOMC 將在 3 月進行第三次、也是最後一次升息的預測，但明天公布的 11 月 CPI 將是關鍵考驗。",
+   "page": 2,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-us-daily-2",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-us-daily",
+   "broker": "Goldman Sachs",
+   "title": "US Daily: December FOMC Recap: Hawkish Dots, but the Pace Is Still an Open Question",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "央行、利率與匯率",
+   "tags": [
+    "美國",
+    "聯準會",
+    "點陣圖",
+    "通膨",
+    "央行溝通"
+   ],
+   "quote": "If inflation does not improve over the next two months as we expect, we would likely expect a January hike, more than one hike in 2027, or both.",
+   "quote_zh": "如果未來兩個月通膨沒有如我們預期般改善，我們很可能會改為預期 1 月升息、2027 年不只一次升息，或兩者皆有。",
+   "page": 2,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-us-daily-3",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-us-daily",
+   "broker": "Goldman Sachs",
+   "title": "US Daily: December FOMC Recap: Hawkish Dots, but the Pace Is Still an Open Question",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "央行、利率與匯率",
+   "tags": [
+    "美國",
+    "聯準會",
+    "點陣圖",
+    "通膨",
+    "央行溝通"
+   ],
+   "quote": "Despite the hawkish dots, neither the statement nor the press conference provided a clear signal that the FOMC intends to hike again in January.",
+   "quote_zh": "儘管點陣圖偏鷹，聲明與記者會都沒有明確暗示 FOMC 打算在 1 月再次升息。",
+   "page": 2,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-top-of-mind-1",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-top-of-mind",
+   "broker": "Goldman Sachs",
+   "title": "Top of Mind: Election reflections",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "美國政治與政策",
+   "tags": [
+    "美國",
+    "期中選舉",
+    "財政政策",
+    "醫療費用",
+    "法國",
+    "巴西"
+   ],
+   "quote": "Deadlines are the most likely path to deals.",
+   "quote_zh": "財政截止日是最可能促成交易的路徑。",
+   "page": 4,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-top-of-mind-2",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-top-of-mind",
+   "broker": "Goldman Sachs",
+   "title": "Top of Mind: Election reflections",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "美國政治與政策",
+   "tags": [
+    "美國",
+    "期中選舉",
+    "財政政策",
+    "醫療費用",
+    "法國",
+    "巴西"
+   ],
+   "quote": "The lesson of this election is that moderation triumphed",
+   "quote_zh": "這次選舉的教訓是溫和派勝出。",
+   "page": 1,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-top-of-mind-3",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-top-of-mind",
+   "broker": "Goldman Sachs",
+   "title": "Top of Mind: Election reflections",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "歐洲",
+   "tags": [
+    "美國",
+    "期中選舉",
+    "財政政策",
+    "醫療費用",
+    "法國",
+    "巴西"
+   ],
+   "quote": "we think Spanish sovereign debt has the opportunity to decouple from the volatility triggered by the European electoral cycle and re-rate",
+   "quote_zh": "我們認為西班牙公債有機會擺脫歐洲選舉週期帶來的波動，並獲得重新評價。",
+   "page": 17,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-global-credit-trader-1",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-global-credit-trader",
+   "broker": "Goldman Sachs",
+   "title": "Global Credit Trader: Assessing the Scope for 'CCC Contagion'",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "信用債",
+   "tags": [
+    "美國",
+    "歐洲",
+    "高收益債",
+    "槓桿貸款",
+    "投資級信用",
+    "人工智慧"
+   ],
+   "quote": "We view the CCC bucket as an exceptionally idiosyncratic universe of firms experiencing a range of unique business headwinds—with limited read-through to the broader leveraged finance universe.",
+   "quote_zh": "我們把 CCC 這一層看成一群極度個別化的公司，各自面臨獨特的經營逆風，對更廣的槓桿融資市場參考意義有限。",
+   "page": 2,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-global-credit-trader-2",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-global-credit-trader",
+   "broker": "Goldman Sachs",
+   "title": "Global Credit Trader: Assessing the Scope for 'CCC Contagion'",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "信用債",
+   "tags": [
+    "美國",
+    "歐洲",
+    "高收益債",
+    "槓桿貸款",
+    "投資級信用",
+    "人工智慧"
+   ],
+   "quote": "We continue to expect some tactical spread tightening during the final stretch of 2026, before gearing up for a busy 2027 (alongside modest spread widening across most markets next year).",
+   "quote_zh": "我們仍預期 2026 年最後這段會有一些戰術性的價差收窄，接著迎向忙碌的 2027 年（明年多數市場價差將溫和走寬）。",
+   "page": 7,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-global-credit-trader-3",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-global-credit-trader",
+   "broker": "Goldman Sachs",
+   "title": "Global Credit Trader: Assessing the Scope for 'CCC Contagion'",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "信用債",
+   "tags": [
+    "美國",
+    "歐洲",
+    "高收益債",
+    "槓桿貸款",
+    "投資級信用",
+    "人工智慧"
+   ],
+   "quote": "We expect BBs will continue to encounter a challenging supply technical due to AI-related supply. As a result, we favor the B rated cohort.",
+   "quote_zh": "我們預期 BB 層會因 AI 相關供給而持續面臨不利的供需技術面，因此偏好 B 評等層。",
+   "page": 10,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-european-economics-analyst-1",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-european-economics-analyst",
+   "broker": "Goldman Sachs",
+   "title": "European Economics Analyst: ECB Preview—Lagarde's Last Hike",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "央行、利率與匯率",
+   "tags": [
+    "歐洲央行",
+    "歐洲",
+    "通膨",
+    "天然氣",
+    "前瞻指引"
+   ],
+   "quote": "As a result, we maintain our forecast that next week’s hike will be the last of this cycle.",
+   "quote_zh": "因此，我們維持預測：下週的升息將是這個循環的最後一次。",
+   "page": 7,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-european-economics-analyst-2",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-european-economics-analyst",
+   "broker": "Goldman Sachs",
+   "title": "European Economics Analyst: ECB Preview—Lagarde's Last Hike",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "央行、利率與匯率",
+   "tags": [
+    "歐洲央行",
+    "歐洲",
+    "通膨",
+    "天然氣",
+    "前瞻指引"
+   ],
+   "quote": "puts the ECB on the cusp of another rate hike in March, with a simulated peak rate of 2.9%.",
+   "quote_zh": "（核心通膨略高、成長略弱與更高的條件化曲線）讓 ECB 站在三月再升息的邊緣，模擬的利率高點為 2.9%。",
+   "page": 6,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-european-economics-analyst-3",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-european-economics-analyst",
+   "broker": "Goldman Sachs",
+   "title": "European Economics Analyst: ECB Preview—Lagarde's Last Hike",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "央行、利率與匯率",
+   "tags": [
+    "歐洲央行",
+    "歐洲",
+    "通膨",
+    "天然氣",
+    "前瞻指引"
+   ],
+   "quote": "We maintain our expectation for normalisation cuts from December 2027 as the inflation shock fades, leaving our rate path below market pricing.",
+   "quote_zh": "我們維持預期，隨著通膨衝擊消退，自 2027 年 12 月起進行正常化降息，使我們的利率路徑低於市場定價。",
+   "page": 7,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-european-economics-analyst-4",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-european-economics-analyst",
+   "broker": "Goldman Sachs",
+   "title": "European Economics Analyst: ECB Preview—Lagarde's Last Hike",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "歐洲",
+   "tags": [
+    "歐洲央行",
+    "歐洲",
+    "通膨",
+    "天然氣",
+    "前瞻指引"
+   ],
+   "quote": "core inflation is running 0.2pp below the Q4 projections at 2.4%, showing no significant indirect effects from the energy price increase so far.",
+   "quote_zh": "核心通膨為 2.4%，比第四季預測低 0.2 個百分點，至今看不出能源漲價有明顯的間接效應。",
+   "page": 3,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-europe-technology-1",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-europe-technology",
+   "broker": "Goldman Sachs",
+   "title": "Europe Technology: Semiconductors: FAQs regarding proposed China equipment restrictions for European Semicap",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "AI 與半導體",
+   "tags": [
+    "出口管制",
+    "半導體",
+    "歐洲",
+    "荷蘭",
+    "中國",
+    "美國"
+   ],
+   "quote": "the Match Act would seem, other things beings equal, to impact 5%-10% of ASML group revenues in 2028",
+   "quote_zh": "以現行形式而言，在其他條件不變下，MATCH 法案看來會影響 ASML 2028 年集團營收的 5%–10%。",
+   "page": 3,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-europe-technology-2",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-europe-technology",
+   "broker": "Goldman Sachs",
+   "title": "Europe Technology: Semiconductors: FAQs regarding proposed China equipment restrictions for European Semicap",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "中國",
+   "tags": [
+    "出口管制",
+    "半導體",
+    "歐洲",
+    "荷蘭",
+    "中國",
+    "美國"
+   ],
+   "quote": "continue to believe that a significant portion of any lost revenues in China would likely shift to other regions",
+   "quote_zh": "我們仍認為，中國流失的營收中有相當一部分很可能會轉移到其他地區。",
+   "page": 3,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-europe-technology-3",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-europe-technology",
+   "broker": "Goldman Sachs",
+   "title": "Europe Technology: Semiconductors: FAQs regarding proposed China equipment restrictions for European Semicap",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "美國政治與政策",
+   "tags": [
+    "出口管制",
+    "半導體",
+    "歐洲",
+    "荷蘭",
+    "中國",
+    "美國"
+   ],
+   "quote": "the impact on ASML and other European semiconductor equipment companies would be felt in 2028 onwards",
+   "quote_zh": "對 ASML 及其他歐洲半導體設備公司的衝擊將自 2028 年起才會感受到。",
+   "page": 2,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-europe-technology-4",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-europe-technology",
+   "broker": "Goldman Sachs",
+   "title": "Europe Technology: Semiconductors: FAQs regarding proposed China equipment restrictions for European Semicap",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "歐洲",
+   "tags": [
+    "出口管制",
+    "半導體",
+    "歐洲",
+    "荷蘭",
+    "中國",
+    "美國"
+   ],
+   "quote": "c.80% of BESI shipment revenues to China are for non-domestic producers",
+   "quote_zh": "BESI 對中國的出貨營收中約 80% 是給非中國本土的廠商。",
+   "page": 3,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-asian-equity-perspectives-1",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-asian-equity-perspectives",
+   "broker": "Goldman Sachs",
+   "title": "Asian Equity Perspectives: Feedback on the final stretch",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "AI 與半導體",
+   "tags": [
+    "亞股",
+    "韓國",
+    "記憶體",
+    "日本",
+    "印度",
+    "指數納入資格"
+   ],
+   "quote": "memory supply will fall short of demand in both 2027 and 2028, which indicates that pricing and profitability will remain elevated",
+   "quote_zh": "記憶體供給在 2027 與 2028 年都會不及需求，代表價格與獲利將維持在高檔。",
+   "page": 2,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-asian-equity-perspectives-2",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-asian-equity-perspectives",
+   "broker": "Goldman Sachs",
+   "title": "Asian Equity Perspectives: Feedback on the final stretch",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "亞太（韓國、印度、東南亞）",
+   "tags": [
+    "亞股",
+    "韓國",
+    "記憶體",
+    "日本",
+    "印度",
+    "指數納入資格"
+   ],
+   "quote": "the current trailing price/book ratio implies a 70% cut to next year’s consensus earnings forecast, or a 60% cut to 2028 numbers",
+   "quote_zh": "目前的追蹤市淨比隱含明年共識獲利預估被砍 70%，或 2028 年數字被砍 60%。",
+   "page": 4,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-asian-equity-perspectives-3",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-asian-equity-perspectives",
+   "broker": "Goldman Sachs",
+   "title": "Asian Equity Perspectives: Feedback on the final stretch",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "央行、利率與匯率",
+   "tags": [
+    "亞股",
+    "韓國",
+    "記憶體",
+    "日本",
+    "印度",
+    "指數納入資格"
+   ],
+   "quote": "firmer policy rates together with US 10-year Treasury note yields at 5% are a greater headwind for Asian equities than at the start of the year",
+   "quote_zh": "政策利率走升加上美國 10 年期公債殖利率來到 5%，對亞股構成的逆風比年初更大。",
+   "page": 3,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-asian-equity-perspectives-4",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-asian-equity-perspectives",
+   "broker": "Goldman Sachs",
+   "title": "Asian Equity Perspectives: Feedback on the final stretch",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "日本",
+   "tags": [
+    "亞股",
+    "韓國",
+    "記憶體",
+    "日本",
+    "印度",
+    "指數納入資格"
+   ],
+   "quote": "The 16% upside to our end-2027 Topix target compares favorably with other Asian regional markets on a volatility-adjusted basis",
+   "quote_zh": "我們東證指數 2027 年底目標價的 16% 上檔空間，經波動調整後優於亞洲其他區域市場。",
+   "page": 4,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-asian-equity-perspectives-5",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-asian-equity-perspectives",
+   "broker": "Goldman Sachs",
+   "title": "Asian Equity Perspectives: Feedback on the final stretch",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "中國",
+   "tags": [
+    "亞股",
+    "韓國",
+    "記憶體",
+    "日本",
+    "印度",
+    "指數納入資格"
+   ],
+   "quote": "many investors see potential for a tradable rally, particularly in H shares",
+   "quote_zh": "許多投資人看到可交易反彈的潛力，特別是 H 股。",
+   "page": 6,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-asian-equity-perspectives-6",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-asian-equity-perspectives",
+   "broker": "Goldman Sachs",
+   "title": "Asian Equity Perspectives: Feedback on the final stretch",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "亞太（韓國、印度、東南亞）",
+   "tags": [
+    "亞股",
+    "韓國",
+    "記憶體",
+    "日本",
+    "印度",
+    "指數納入資格"
+   ],
+   "quote": "we remain underweight, principally because the risk of a downgrade from emerging market to standalone market status by MSCI remains a significant overhang",
+   "quote_zh": "我們維持減碼，主因是 MSCI 把印尼從新興市場降為獨立市場的風險仍是重大壓力。",
+   "page": 6,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-americas-pipelines-and-mlps-1",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-americas-pipelines-and-mlps",
+   "broker": "Goldman Sachs",
+   "title": "Americas Pipelines and MLPs: 2027 LNG Margins Still Robust Despite Recent Moderation in Global Gas Prices - Buy VG, GLNG, LNG, EE",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "能源與原物料",
+   "tags": [
+    "美國",
+    "液化天然氣",
+    "天然氣",
+    "中東",
+    "歐洲",
+    "併購"
+   ],
+   "quote": "FY27 global gas spreads have declined ~30% on average since October peaks - though are still nearly 4x higher vs pre-conflict levels.",
+   "quote_zh": "2027 年全球氣價利差自 10 月高點平均下滑約 30%，但仍比衝突前水準高出將近 4 倍。",
+   "page": 2,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-americas-pipelines-and-mlps-2",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-americas-pipelines-and-mlps",
+   "broker": "Goldman Sachs",
+   "title": "Americas Pipelines and MLPs: 2027 LNG Margins Still Robust Despite Recent Moderation in Global Gas Prices - Buy VG, GLNG, LNG, EE",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "能源與原物料",
+   "tags": [
+    "美國",
+    "液化天然氣",
+    "天然氣",
+    "中東",
+    "歐洲",
+    "併購"
+   ],
+   "quote": "We still see upside across the US LNG complex for VG, GLNG, LNG and EE.",
+   "quote_zh": "我們仍看好美國 LNG 族群中 VG、GLNG、LNG 與 EE 的上漲空間。",
+   "page": 3,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-americas-pipelines-and-mlps-3",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-americas-pipelines-and-mlps",
+   "broker": "Goldman Sachs",
+   "title": "Americas Pipelines and MLPs: 2027 LNG Margins Still Robust Despite Recent Moderation in Global Gas Prices - Buy VG, GLNG, LNG, EE",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "地緣政治（中東與戰事）",
+   "tags": [
+    "美國",
+    "液化天然氣",
+    "天然氣",
+    "中東",
+    "歐洲",
+    "併購"
+   ],
+   "quote": "particularly as global buyers seek secure, long-term ex-Persian Gulf LNG supply amid ongoing supply disruptions.",
+   "quote_zh": "尤其在供應持續中斷之下，全球買家正尋求波斯灣以外、安全且長期的 LNG 供應。",
+   "page": 5,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
+  {
+   "id": "2026-12-09-goldman-sachs-americas-pipelines-and-mlps-4",
+   "week": "2026-W50",
+   "slug": "2026-12-09-goldman-sachs-americas-pipelines-and-mlps",
+   "broker": "Goldman Sachs",
+   "title": "Americas Pipelines and MLPs: 2027 LNG Margins Still Robust Despite Recent Moderation in Global Gas Prices - Buy VG, GLNG, LNG, EE",
+   "title_source": "pdf_meta",
+   "title_confident": true,
+   "date": "2026-12-09",
+   "due": "2027-03-09",
+   "filed": "2026-12-13",
+   "theme": "金融、併購與企業",
+   "tags": [
+    "美國",
+    "液化天然氣",
+    "天然氣",
+    "中東",
+    "歐洲",
+    "併購"
+   ],
+   "quote": "which is focused on accelerating the growth pipeline of FLNG vessels and maximizing shareholder value (and could include a sale of the company, per management)",
+   "quote_zh": "（策略檢討）著重於加速 FLNG 船隊的成長管線並極大化股東價值，依管理層說法也可能包括出售公司。",
+   "page": 4,
+   "status": "觀察中",
+   "verdict": "",
+   "verdictDate": ""
+  },
   {
    "id": "2026-11-27-goldman-sachs-european-economics-analyst-1",
    "week": "2026-W48",
@@ -12233,9 +13937,9 @@
    "quote": "Mean opposition to company resolutions at 25 major asset management companies was\n  10.7%, broadly flat from 10.8% a year earlier. Opposition to director/audit & supervisory\n  board member appointments/dismissal resolutions fell, while opposition to executive\n  compensation and takeover defense resolutions rose.",
    "quote_zh": "25 家主要資產管理公司對公司議案的平均反對率為 10.7%，與一年前的 10.8% 大致持平。對董事、監察人（監查等委員）選任解任議案的反對下降，對經營者報酬與反收購措施議案的反對則上升。",
    "page": 2,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "日本資產管理公司股東會投票行為的統計（反對率、毒丸、董事選任），是歷史描述，不是預測。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-nomura-1320479-2",
@@ -12258,9 +13962,9 @@
    "quote": "Median opposition actually fell from 100.0% in\n  2025 to 95.2% in 2026, which we attribute to the rise in the number of reactive poison\n  pills.",
    "quote_zh": "中位數反對率其實從 2025 年的 100.0% 降到 2026 年的 95.2%，我們認為這是事後型毒丸件數增加所致。",
    "page": 2,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "日本資產管理公司股東會投票行為的統計（反對率、毒丸、董事選任），是歷史描述，不是預測。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-nomura-1320479-3",
@@ -12283,9 +13987,9 @@
    "quote": "eight asset management\n  companies opposed the director election proposal at the information and communication\n  company, while only five supported the proposal to remove that director.",
    "quote_zh": "有八家資產管理公司反對該資訊通信公司的董事選任議案，卻只有五家贊成解任同一名董事的提案。",
    "page": 5,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "日本資產管理公司股東會投票行為的統計（反對率、毒丸、董事選任），是歷史描述，不是預測。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-nomura-1320375-1",
@@ -12310,9 +14014,9 @@
    "quote": "From a month ago, we expect many central banks to raise rates further but see them as recalibrations, not the start of long rate-hiking cycles.",
    "quote_zh": "與一個月前相比，我們預期許多央行會再升息，但我們把這些升息視為校準，而不是長升息循環的開始。",
    "page": 1,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "部分應驗",
+   "verdict": "主張分兩段：許多央行會再升息、但只是校準而非長循環。第一段成立：聯準會 9 月升、12/09 幾乎確定再升，ECB 準備第三次，RBI 12 月升兩碼，日銀 12/18 看升。第二段還沒成立，而且跡象相反：新聞側 2027 年仍定價升息兩次，節目側 Seema Shah 說循環可能拖到 2028 年。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-nomura-1320375-2",
@@ -12416,9 +14120,9 @@
    "quote": "Empire manufacturing index 7.6 for September vs. median forecast 15.0, prior 20.6",
    "quote_zh": "九月 Empire 製造業指數 7.6，中位數預估 15.0，前值 20.6。",
    "page": 1,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "9 月 Empire 製造業指數的公布值，是數據紀錄，不是預測。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-goldman-sachs-usa-2",
@@ -12441,9 +14145,9 @@
    "quote": "The composition of the report was weak, with the new orders (-15.3pt to 2.0)",
    "quote_zh": "這份報告的組成偏弱，新訂單（-15.3 點至 2.0）……",
    "page": 1,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "同一份 Empire 報告的新訂單分項描述，是數據紀錄。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-goldman-sachs-usa-3",
@@ -12466,9 +14170,9 @@
    "quote": "current (+4.5pt to 63.1) and expected (+9.6pt to 67.3)",
    "quote_zh": "現行（+4.5 點至 63.1）與預期（+9.6 點至 67.3）〔支付價格〕。",
    "page": 1,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "同一份 Empire 報告的價格分項描述，是數據紀錄。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-goldman-sachs-us-morning-call-1",
@@ -12492,9 +14196,9 @@
    "quote": "(2:28) Ben Snider – Strategy: Stay bullish equities, even as rates rise",
    "quote_zh": "（2:28）Ben Snider——策略：維持看多股市，即使利率上升。",
    "page": 1,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "落空",
+   "verdict": "主張「即使利率上升，仍維持看多股市」。利率確實升了（10 年期 12/3 收 5.08%），股市沒有給報酬：圖表庫算出標普 9 到 11 月連三個月收黑、合計 −4.4%，那指 12/4 仍比 10/6 高點低一成以上，費半七週內六次單日跌逾 6%。三個月窗口內，看多的部位輸給利率上升。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-goldman-sachs-us-morning-call-2",
@@ -12518,9 +14222,9 @@
    "quote": "US Weekly Kickstart, Snider: The impact of higher interest rates on equities in",
    "quote_zh": "美國每週 Kickstart，Snider：較高利率對股市的影響。",
    "page": 1,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "這是一則節目段落標題（較高利率對股市的影響），沒有主張內容。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-goldman-sachs-us-morning-call-3",
@@ -12544,9 +14248,9 @@
    "quote": "(4:26) Bonnie Herzog – Beer trends decline; Buy STZ, TAP; Sell SAM",
    "quote_zh": "（4:26）Bonnie Herzog——啤酒趨勢下滑；買進 STZ、TAP；賣出 SAM。",
    "page": 1,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "啤酒個股的買賣建議（STZ、TAP、SAM），五庫沒有這些個股的股價資料。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-goldman-sachs-us-daily-1",
@@ -12570,9 +14274,9 @@
    "quote": "We estimate that roughly 40% of the decline in the labor share since the 1990s can be accounted for by these three factors",
    "quote_zh": "我們估計，1990 年代以來勞動份額下滑的部分中，約有 40% 可以由這三個因素來解釋。",
    "page": 3,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "對 1990 年代以來勞動份額下滑原因的結構性估計（約 40%），是研究結論，不是三個月可驗的預測。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-goldman-sachs-us-daily-2",
@@ -12596,9 +14300,9 @@
    "quote": "The first structural factor is the steady increase in aggregate markups since the 1990s (Exhibit 3, left), connected in part to the growing dominance of high performing “superstar” firms, which has raised companies’ profit shares and thus lowered their labor shares",
    "quote_zh": "第一個結構性因素，是 1990 年代以來整體加價幅度的穩定上升（圖 3 左），這一部分與高績效「superstar」廠商日益壯大的支配地位有關；它推高了企業的利潤占比，也因此壓低了它們的勞動占比。",
    "page": 3,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "對加價幅度上升與超級明星企業的結構性描述，不是預測。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-goldman-sachs-us-daily-3",
@@ -12622,9 +14326,9 @@
    "quote": "AI is likely to automate many tasks currently performed by workers, and if it continues to be the case that this displacement outpaces the rate at which new tasks done by labor emerge, that would likely lower the labor share further.",
    "quote_zh": "AI 很可能會自動化許多目前由勞工執行的任務；如果這種位移持續快過勞動端新任務出現的速度，那就可能進一步壓低勞動所得份額。",
    "page": 5,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "AI 自動化可能壓低勞動所得份額，是長期條件句，三個月內無從驗證。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-goldman-sachs-rates-vol-monitor-1",
@@ -12649,9 +14353,9 @@
    "quote": "In some sense, the under-explored risk to the recent rates regime remains a more pronounced widening of the distribution around medium-term rate outcomes.",
    "quote_zh": "某種意義上，近期利率體制下未被充分探討的風險，仍然是中期利率結果的分布出現更明顯的擴大。",
    "page": 2,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "說的是一個「未被充分探討的風險」，沒有說會發生，也沒有中期利率分布的資料可以對照。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-goldman-sachs-rates-vol-monitor-2",
@@ -12676,9 +14380,9 @@
    "quote": "Last week’s ECB meeting offered a template for the potential impact of an overtly hawkish signal accompanying a hike, with upper left vol leading a sharp repricing across the surface as the signal opened up the distribution around the policy path.",
    "quote_zh": "上週的歐洲央行會議，示範了升息伴隨明確鷹派訊號可能造成的衝擊：該訊號撐開了政策路徑的分布，曲面左上角的波動率領頭，整個曲面急速重新定價。",
    "page": 3,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "描述 9 月 ECB 會議對波動率曲面的影響，是歷史描述，不是預測。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-goldman-sachs-rates-vol-monitor-3",
@@ -12703,9 +14407,9 @@
    "quote": "With any supply effect likely to show up first and foremost in spreads, and uncertainty around Treasury’s reaction function still present, we are skeptical that the buybacks should meaningfully lower long-end swaption volatility.",
    "quote_zh": "由於任何供給效應最先、也最主要會反映在利差上，加上財政部反應函數的不確定性仍在，我們懷疑買回能顯著壓低長端 swaption 的波動率。",
    "page": 4,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "主張財政部買回壓不低長端 swaption 波動率。五庫沒有 swaption 波動率序列。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-goldman-sachs-global-markets-daily-1",
@@ -12730,9 +14434,9 @@
    "quote": "we continue to expect a floor to remain under foreign purchases of US-domiciled credit and view a broader repatriation of flows as unlikely.",
    "quote_zh": "我們仍預期外國對美國註冊信用債的買盤會有一個底，並認為更廣泛的資金回流不太可能發生。",
    "page": 5,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "主張外國買美國信用債的買盤有底、資金大規模回流不太可能。五庫沒有外資買美國信用債的流量數據；新聞側「四分之三大型退休基金已撤出最多10%美國資產」講的是整體資產，不是信用債，不能拿來代替。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-goldman-sachs-global-markets-daily-2",
@@ -12757,9 +14461,9 @@
    "quote": "we would expect these reductions to be modest relative to the size of the broader USD IG market",
    "quote_zh": "我們預期這些減碼相對於整體美元投資級市場的規模而言是溫和的。",
    "page": 4,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "應驗",
+   "verdict": "主張日本投資人減碼對整體美元投資級市場的影響溫和。三個月後投等利差幾乎沒動：圖表庫記 11/25 高點只到 0.99%，12/2 回到 0.94%，連 11 月的信用壓力都只讓投等吐回 38.5%。投資級市場沒有出現被減碼壓出來的走闊。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-goldman-sachs-global-markets-daily-3",
@@ -12784,9 +14488,9 @@
    "quote": "we do not view hedging costs as the key allocation consideration and believe macroeconomic activity, corporate profits, and credit fundamentals are more important.",
    "quote_zh": "我們不把避險成本視為關鍵的配置考量，並認為總體經濟活動、企業獲利與信用基本面更為重要。",
    "page": 5,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "配置原則的表述（避險成本不是關鍵，基本面更重要），不可證偽。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-goldman-sachs-china-1",
@@ -12810,9 +14514,9 @@
    "quote": "we lower our Q3 sequential growth forecast to 4.0% qoq annualized from 5.0% qoq annualized previously, while maintaining our forecasts for subsequent quarters",
    "quote_zh": "我們把第三季的季增年率成長預測從先前的 5.0% 下修到 4.0%，後續各季的預測則維持不變。",
    "page": 4,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "對中國第三季季增年率的預測（下修到 4.0%）。五庫在窗口內沒有中國第三季 GDP 的公布值。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-goldman-sachs-china-2",
@@ -12836,9 +14540,9 @@
    "quote": "We caution that the revised definition may understate labor market stress among the younger generation",
    "quote_zh": "我們提醒，修訂後的定義可能低估了年輕世代承受的勞動市場壓力。",
    "page": 3,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "提醒青年失業率新定義可能低估壓力，是方法論評論，不可證偽。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-goldman-sachs-china-3",
@@ -12862,9 +14566,9 @@
    "quote": "Recent signals from the State Council, MOF, and NDRC have raised market expectations for additional stimulus later this year",
    "quote_zh": "國務院、財政部與發改委近期釋出的訊號，已經推高市場對今年稍晚追加刺激的預期。",
    "page": 4,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "描述的是 9 月當下市場對追加刺激的預期。圖表庫 FXI 自 7 月底連跌四個多月、12/4 收在 2025 年 4 月以來最低，政治局會議在本週，但原句沒有預測刺激會不會來。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-citi-trip-com-group-ltd-tcom-o-2q26-revs-in-line-while-adj-op-was-1",
@@ -12888,9 +14592,9 @@
    "quote": "We view TCOM’s 2Q26 results as decent with adj. OP above",
    "quote_zh": "我們認為攜程 2026 年第二季成績不錯，調整後營業利益高於（共識）。",
    "page": 1,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "攜程 2Q26 成績評價、62 美元目標價與下行風險。五庫沒有 TCOM 股價；陸股整體偏弱（圖表庫 FXI 今年 −18.3%），但不能拿大盤代替個股。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-citi-trip-com-group-ltd-tcom-o-2q26-revs-in-line-while-adj-op-was-2",
@@ -12914,9 +14618,9 @@
    "quote": "Our target price of US$62 for Trip.com is based on SOTP.",
    "quote_zh": "我們對攜程的 62 美元目標價係以分部加總法計算。",
    "page": 3,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "攜程 2Q26 成績評價、62 美元目標價與下行風險。五庫沒有 TCOM 股價；陸股整體偏弱（圖表庫 FXI 今年 −18.3%），但不能拿大盤代替個股。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-citi-trip-com-group-ltd-tcom-o-2q26-revs-in-line-while-adj-op-was-3",
@@ -12940,9 +14644,9 @@
    "quote": "Downside risks that could prevent the shares from reaching our target price include: 1) a further softening of the China macro",
    "quote_zh": "可能使股價無法達到目標價的下行風險包括：一，中國總體環境進一步走軟。",
    "page": 3,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "攜程 2Q26 成績評價、62 美元目標價與下行風險。五庫沒有 TCOM 股價；陸股整體偏弱（圖表庫 FXI 今年 −18.3%），但不能拿大盤代替個股。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-citi-infratil-limited-ift-nz-ift-investor-day-initial-thoughts-up-1",
@@ -12967,9 +14671,9 @@
    "quote": "IFT has upgraded EBITDA guidance to NZ$1,320-1,420m, +$20m or",
    "quote_zh": "IFT 將 EBITDA 指引上修至 NZ$1,320–1,420m，增加 NZ$20m，或",
    "page": 1,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "Infratil（紐西蘭）投資人日的財測、資料中心管線與目標價。五庫沒有 IFT 股價或後續財報，無從驗證「市場正面反應」或 NZ$18.5 目標價。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-citi-infratil-limited-ift-nz-ift-investor-day-initial-thoughts-up-2",
@@ -12994,9 +14698,9 @@
    "quote": "Moreover, Longroad's identified data center pipeline now stands at 10GW (from 4GW prior) enabling significant medium term",
    "quote_zh": "此外，Longroad 已辨識的資料中心管線目前達 10GW（先前為 4GW），帶來顯著的中期",
    "page": 1,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "Infratil（紐西蘭）投資人日的財測、資料中心管線與目標價。五庫沒有 IFT 股價或後續財報，無從驗證「市場正面反應」或 NZ$18.5 目標價。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-citi-infratil-limited-ift-nz-ift-investor-day-initial-thoughts-up-3",
@@ -13021,9 +14725,9 @@
    "quote": "upside as this is developed. We are Buy rated on IFT and expect positive reaction to the guidance and DC pipeline upgrade for Longroad.",
    "quote_zh": "上檔空間隨開發而實現。我們對 IFT 給予買進評等，並預期市場會對指引上修與 Longroad 資料中心管線上修正面反應。",
    "page": 1,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "Infratil（紐西蘭）投資人日的財測、資料中心管線與目標價。五庫沒有 IFT 股價或後續財報，無從驗證「市場正面反應」或 NZ$18.5 目標價。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-citi-infratil-limited-ift-nz-ift-investor-day-initial-thoughts-up-4",
@@ -13048,9 +14752,9 @@
    "quote": "Our $18.5 target price is set at a 10% premium to our DCF value of $16.8",
    "quote_zh": "我們的 NZ$18.5 目標價，是在 NZ$16.8 的 DCF 價值上加 10% 溢價。",
    "page": 4,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "Infratil（紐西蘭）投資人日的財測、資料中心管線與目標價。五庫沒有 IFT 股價或後續財報，無從驗證「市場正面反應」或 NZ$18.5 目標價。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-citi-grab-holdings-ltd-grabo-atome-acquisition-management-call-ta-1",
@@ -13073,9 +14777,9 @@
    "quote": "over the past six months and lingering scrutiny around integration and execution risks.",
    "quote_zh": "（投資人消化這筆交易需要時間，特別是）過去六個月區域內已有多筆金融科技交易，且市場對整合與執行風險的疑慮仍在。",
    "page": 1,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "Grab 收購案的目標價與定位判斷。五庫沒有 Grab 股價，無法對照 6.50 美元目標價或市場反應。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-citi-grab-holdings-ltd-grabo-atome-acquisition-management-call-ta-2",
@@ -13098,9 +14802,9 @@
    "quote": "Our sum-of-the-parts model delivers a target price for Grab of US$6.50.",
    "quote_zh": "我們的分部加總模型得出 Grab 目標價 6.50 美元。",
    "page": 8,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "Grab 收購案的目標價與定位判斷。五庫沒有 Grab 股價，無法對照 6.50 美元目標價或市場反應。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-citi-grab-holdings-ltd-grabo-atome-acquisition-management-call-ta-3",
@@ -13123,9 +14827,9 @@
    "quote": "we believe Grab is proven to sustain as a solid structural regional player in ASEAN Internet.",
    "quote_zh": "我們認為 Grab 已證明能在東協網路產業中持續作為穩固的結構性區域業者。",
    "page": 8,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "Grab 收購案的目標價與定位判斷。五庫沒有 Grab 股價，無法對照 6.50 美元目標價或市場反應。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-citi-china-otas-assessment-on-administrative-guidance-meeting-by--1",
@@ -13149,9 +14853,9 @@
    "quote": "We think this guidance meeting could target to extend the earlier rectification guidance for TCOM to other players",
    "quote_zh": "我們認為這場指導會議的目標，可能是把先前對攜程的整改指導延伸到其他業者。",
    "page": 1,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "中國線上旅遊平台（攜程、同程）的監管會議解讀。五庫在窗口內沒有後續監管行動或這些公司的股價資料。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-citi-china-otas-assessment-on-administrative-guidance-meeting-by--2",
@@ -13175,9 +14879,9 @@
    "quote": "TCOM and Tongcheng ranked 4/5th among all 6 participating platforms, potentially indicating they are not the primary targets of the meeting.",
    "quote_zh": "攜程與同程在六家出席平台中排名第四、第五，可能顯示它們不是這次會議的主要對象。",
    "page": 1,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "中國線上旅遊平台（攜程、同程）的監管會議解讀。五庫在窗口內沒有後續監管行動或這些公司的股價資料。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-citi-china-otas-assessment-on-administrative-guidance-meeting-by--3",
@@ -13201,9 +14905,9 @@
    "quote": "rectification measures together with recent weak travel demand could weigh on 3Q26 outlook but expect its take rate could recover gradually",
    "quote_zh": "整改措施加上近期偏弱的旅遊需求，可能壓抑第三季展望，但預期其抽成率可望逐步回升。",
    "page": 1,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "中國線上旅遊平台（攜程、同程）的監管會議解讀。五庫在窗口內沒有後續監管行動或這些公司的股價資料。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-citi-20260915-1",
@@ -13227,9 +14931,9 @@
    "quote": "a hunt for growth, either premium growth on an absolute basis or better than expected earnings growth.",
    "quote_zh": "對成長的搜索，不是絕對值上的溢價成長，就是優於預期的盈餘成長。",
    "page": 1,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "醫材／生技個股（FPH、RMD 等）的投資人情緒與共識預估描述。五庫沒有這些個股的股價或財報資料，到期時無從對照。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-citi-20260915-2",
@@ -13253,9 +14957,9 @@
    "quote": "generate debate, with specialists on the whole more skeptical than generalists about a return to prior form and the possibility of outperforming expectations.",
    "quote_zh": "持續引發辯論，專科投資人整體上比通才投資人更懷疑它能回到過去的樣子、也更懷疑它能超出預期。",
    "page": 1,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "醫材／生技個股（FPH、RMD 等）的投資人情緒與共識預估描述。五庫沒有這些個股的股價或財報資料，到期時無從對照。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-citi-20260915-3",
@@ -13279,9 +14983,9 @@
    "quote": "We think FPH offers both reliable delivery and growth that sets it apart, with lower exposure to consumer dynamics than some other areas of med tech.",
    "quote_zh": "我們認為 FPH 同時提供可靠的交付與成長，這使它與眾不同，而且對消費端動能的曝險低於醫材的其他某些區塊。",
    "page": 1,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "醫材／生技個股（FPH、RMD 等）的投資人情緒與共識預估描述。五庫沒有這些個股的股價或財報資料，到期時無從對照。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-15-citi-20260915-4",
@@ -13305,9 +15009,9 @@
    "quote": "VA consensus calls for 4.8% YoY sales growth in RMD US device sales in 1Q27 including a ~3% headwind from losing revenue from Astral ventilators.",
    "quote_zh": "Visible Alpha 共識預期 RMD 1Q27 美國裝置銷售年增 4.8%，其中包含約 3% 來自失去 Astral 呼吸器營收的逆風。",
    "page": 4,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "醫材／生技個股（FPH、RMD 等）的投資人情緒與共識預估描述。五庫沒有這些個股的股價或財報資料，到期時無從對照。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-14-goldman-sachs-oil-tracker-1",
@@ -13332,9 +15036,9 @@
    "quote": "Averaging recent external estimates and our visible stocks draws suggests an August deficit of around 3mb/d, wider than our balance estimate of around 1mb/d.",
    "quote_zh": "把近期外部估計與我們的可見庫存去化平均起來，顯示八月缺口約 3mb/d，比我們平衡表估計的約 1mb/d 更寬。",
    "page": 2,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "這是對 8 月供需缺口的估算（約 3mb/d），屬於歷史數據的描述，不是預測。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-14-goldman-sachs-oil-tracker-2",
@@ -13359,9 +15063,9 @@
    "quote": "The attacks on oil infrastructure mark a meaningful escalation of the conflict and increase the probability of our price upside scenario, where Brent exceeds $120 (if 2027 average Gulf output remains 4mb/d below pre-war levels).",
    "quote_zh": "對石油基礎設施的攻擊標誌著衝突的實質升級，並提高了我們上檔價格情境的機率：布蘭特超過 120 美元（若 2027 年波灣平均產量仍比戰前水準低 4mb/d）。",
    "page": 1,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "落空",
+   "verdict": "主張攻擊石油設施會提高「布蘭特破 120 美元」上檔情境的機率。三個月後油價走的是另一邊：WTI 11 月跌近 21%；12/3 荷莫茲衝突升到夏季以來最激烈，布蘭特也只收近 95 美元，之後回到 91～93 美元。上檔情境離實現越來越遠。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-14-goldman-sachs-oil-tracker-3",
@@ -13386,9 +15090,9 @@
    "quote": "China crude imports remain down a large 4mb/d year-over-year (Exhibit 9), but may increase somewhat despite firm crude prices",
    "quote_zh": "中國原油進口仍年減高達 4mb/d（Exhibit 9），但即使原油價格偏硬，進口量仍可能略為回升。",
    "page": 2,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "主張中國原油進口可能略為回升。五庫在窗口內沒有中國原油進口的數據。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-14-citi-20260914-1",
@@ -13412,9 +15116,9 @@
    "quote": "Mr. Wallach remains convinced that the Supreme Court will ultimately side with the states. He assigned roughly a 70-80% probability to that outcome",
    "quote_zh": "Wallach 仍然確信最高法院最終會站在州政府這一邊。他給這個結果的機率大約是 70%-80%。",
    "page": 3,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "預測市場對州政府的最高法院案件，五庫在窗口內沒有判決或進度的報導。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-14-citi-20260914-2",
@@ -13438,9 +15142,9 @@
    "quote": "Mr. Wallach stressed that a state victory does not mean prediction markets disappear.",
    "quote_zh": "Wallach 強調，州政府勝訴並不代表預測市場就此消失。",
    "page": 4,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "同一案件的延伸看法（州政府勝訴不代表預測市場消失），沒有判決，無從驗證。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-14-citi-20260914-3",
@@ -13464,9 +15168,9 @@
    "quote": "we do not believe that this potential bull case is currently reflected in the stock",
    "quote_zh": "我們不認為這個潛在的多頭情境目前已反映在股價裡。",
    "page": 8,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "原句沒有寫是哪一檔股票的多頭情境，五庫也沒有對應的股價資料。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-13-goldman-sachs-us-economics-analyst-1",
@@ -13491,9 +15195,9 @@
    "quote": "We do not see a strong economic case for raising the funds rate.",
    "quote_zh": "我們不認為升息有強烈的經濟理由。",
    "page": 3,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "落空",
+   "verdict": "主張升息缺乏強烈的經濟理由，預測上隱含「不該升、也不會一路升」。9 月 FOMC 照升，12/09 再升一碼的機率在 92.5%～98.5%，節目側 Dudley、Sahm 等人也都主張續升。聯準會的行動否定了這個判斷。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-13-goldman-sachs-us-economics-analyst-2",
@@ -13545,9 +15249,9 @@
    "quote": "Macroeconomic evidence suggests that limited rate hikes are unlikely to appreciably offset the much larger inflationary effects of supply shocks.",
    "quote_zh": "總體經濟證據顯示，有限度的升息不太可能明顯抵銷供給衝擊所帶來、規模大得多的通膨效應。",
    "page": 4,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "部分應驗",
+   "verdict": "主張有限度的升息抵不過供給衝擊的通膨效應。CPI 仍在 4.1%、<code>cpi4</code> 亮燈，這半成立。但市場的通膨預期沒有失控：圖表庫算出 10 年損益兩平一年由 2.24% 降到 2.18%，長端上升全是實質利率。實際通膨沒被壓下，預期卻被壓住了。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-13-goldman-sachs-us-economics-analyst-4",
@@ -13599,9 +15303,9 @@
    "quote": "Against this backdrop, we expect the Fed to raise rates by 25bp next week (vs our call for hold previously).",
    "quote_zh": "在此背景下，我們預期聯準會下週將升息 25 個基點（先前我們預測按兵不動）。",
    "page": 2,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "應驗",
+   "verdict": "預測 9 月 FOMC 升息一碼（先前預測按兵不動）。聯準會 9 月確實升息，政策利率到 3.75–4.00%（監控庫 <code>policy_gap</code> 記 FF 3.88%），12/09 會議市場看再升到 4.00–4.25%。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-11-nomura-1320043-2",
@@ -13626,9 +15330,9 @@
    "quote": "Following policy tightening in 2026, we expect the Fed to remain on hold in 2027.",
    "quote_zh": "在 2026 年緊縮政策之後，我們預期聯準會 2027 年將維持利率不變。",
    "page": 2,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "主張的是 2027 全年按兵不動，期間落在帳本到期日（12/10）之後，三個月內無從驗證。現況只能當背景：新聞側 2027 年升息次數的定價從三次降到兩次，與這句方向相反，但市場定價不是結果。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-11-nomura-1320043-3",
@@ -13653,9 +15357,9 @@
    "quote": "Higher for longer crude oil prices could lead to second round effects on consumer prices.",
    "quote_zh": "原油價格若長期居高，可能對消費者物價產生第二輪效應。",
    "page": 2,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "條件句（油價若長期居高，可能有第二輪效應）。前提沒有成立：WTI 11 月跌近 21%；CPI 4.1%（<code>cpi4</code> asof 2026-10-01）停在 10 月讀數，無法拆出第二輪效應。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-11-nomura-1320043-4",
@@ -13680,9 +15384,9 @@
    "quote": "Accounting for this technical update, revisions to economic projections are likely to be hawkish",
    "quote_zh": "把這項技術性調整納入考量後，經濟預測的修正很可能偏鷹。",
    "page": 3,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "主張 9 月經濟預測摘要（SEP）的修正會偏鷹。五庫沒有收錄 9 月點陣圖與預測修正的內容，無法對照。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-11-nomura-1320031-1",
@@ -13707,9 +15411,9 @@
    "quote": "even though we had been in the softer USD camp for almost two months (from 17 July ), higher US inflation, uncertainty over the extent of policy tightening from the Fed, and other market uncertainties makes it tough to sustain a strong conviction towards this view.",
    "quote_zh": "雖然我們站在美元偏弱陣營將近兩個月（自 7 月 17 日起），但美國通膨升高、聯準會緊縮幅度不確定，加上其他市場不確定性，讓我們難以對這個看法維持強烈信心。",
    "page": 2,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "這句說的是野村對「美元偏弱」的信心下降，是立場強度的描述，沒有方向或門檻可驗。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-11-nomura-1320031-2",
@@ -13734,9 +15438,9 @@
    "quote": "Overall, our view of RMB trend appreciation remains intact",
    "quote_zh": "整體而言，我們對人民幣趨勢升值的看法不變。",
    "page": 3,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "主張人民幣趨勢升值不變。五庫在窗口內沒有美元兌人民幣的報價或序列，無從對照。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-11-nomura-1320031-3",
@@ -13761,9 +15465,9 @@
    "quote": "We continue to see scope for TWD to appreciate",
    "quote_zh": "我們仍認為台幣有升值空間。",
    "page": 3,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "落空",
+   "verdict": "主張台幣仍有升值空間。到期前一週新台幣反向走貶：12/2 收 32.991、盤中貶破 33 元；11 月外資匯出 350 億美元、創單月新高，外匯存底減少 67.99 億美元。缺 9/11 當天的基準匯率，所以以到期前的方向與資金流判，沒有看到升值的條件。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-11-nomura-1320031-4",
@@ -13788,9 +15492,9 @@
    "quote": "We believe USD/JPY has passed the turning point and the pair will gradually weaken further into 2027.",
    "quote_zh": "我們認為美元兌日圓已過轉折點，會逐步走弱到 2027 年。",
    "page": 6,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "落空",
+   "verdict": "主張美元兌日圓已過轉折點、會逐步走弱（日圓走強）。到期前日圓反而跌破 160、盤中觸 160.90，創 7 月下旬以來新低，之後一度到 161.47，日美財長為此通話。方向相反。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-08-jpm-5437525-1",
@@ -13842,9 +15546,9 @@
    "quote": "The\nexpected hike itself is unlikely to be the problem; the key risk is whether BoJ\ncommunication turns a largely expected hike into a disorderly rates/FX repricing\nthat then transmits into equities.",
    "quote_zh": "被預期的升息本身不太可能是問題所在；關鍵風險在於日本央行的溝通是否會把一次大致被預期的升息，變成失序的利率／匯率重定價，再傳導進股市。",
    "page": 8,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "這句是風險框架（「關鍵風險在於日銀溝通會不會造成失序重定價」），沒有說會發生。窗口內日圓跌破 160、日美財長通話，可以算匯率壓力，但沒有證據顯示它傳導成股市失序；日銀下一次決議 12/18 已在到期日之後。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-08-jpm-5437525-3",
@@ -14640,9 +16344,9 @@
    "quote": "In energy, we see near-term escalation in the Middle East being bullish energy, but ultimately assume SoH reopening during 4Q26, driving an energy price decline and setting the world up for lower inflation, lower US nominal and real rates, lower debt service burdens, and a cyclical upturn in sentiment at least during 2027.",
    "quote_zh": "在能源上，我們認為中東的近期升級對能源偏多，但最終假設荷莫茲海峽在 2026 年第四季重啟，帶動能源價格下跌，並讓世界迎來較低的通膨、較低的美國名目與實質利率、較輕的債務付息負擔，以及至少在 2027 年出現的循環情緒回升。",
    "page": 2,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "部分應驗",
+   "verdict": "主張分兩段：荷莫茲海峽第四季重啟、帶動能源價格下跌。價格那一段成立：WTI 11 月跌近 21%，是 2020 年 3 月以來最大月跌。重啟那一段沒有成立：12/3 荷莫茲衝突升到夏季以來最激烈，布蘭特仍近 95 美元。油價跌的原因是供給過剩與 OPEC+，不是海峽重開，所以只給部分應驗。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-07-citi-maximilian-layton-ac-2",
@@ -15441,9 +17145,9 @@
    "quote": "But even with these adjustments our forecast remains notably below market pricing on a probability-weighted basis.",
    "quote_zh": "但即使做了這些調整，我們機率加權後的預測仍明顯低於市場定價。",
    "page": 8,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "無法驗證",
+   "verdict": "這句描述的是 9/4 當下高盛預測與市場定價的相對位置，不是對未來的可證偽預測；到期時沒有可對照的機率加權定價資料。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-09-04-goldman-sachs-europe-weekly-kickstart-1",
@@ -16532,9 +18236,9 @@
    "quote": "We expect a shallow 50bp hiking cycle to begin by end-2026, with 25bp hikes each in December and February meetings.",
    "quote_zh": "我們預期一個淺的 50 個基點升息循環將於 2026 年底展開，12 月與 2 月會議各升 25 個基點。",
    "page": 2,
-   "status": "觀察中",
-   "verdict": "",
-   "verdictDate": ""
+   "status": "落空",
+   "verdict": "主張是 2026 年底才開始、總幅只有 50 基點的淺升息循環，12 月與 2 月各 25 基點。結果是 RBI 10 月就首度升息，12 月再一次升兩碼到 6%（投顧 12/5：「RBI政策利率5.5%→6%（+50個基點），10月首度升息後再升」）。升息方向對，但起點早了一季、單次幅度是預測的兩倍，累計已超過「淺 50 基點」。核心是路徑預測，所以判落空。",
+   "verdictDate": "2026-12-07"
   },
   {
    "id": "2026-08-30-goldman-sachs-india-views-3",

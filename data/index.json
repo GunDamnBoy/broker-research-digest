@@ -1,6 +1,395 @@
 {
  "days": [
   {
+   "date": "2026-12-13",
+   "week": "2026-W50",
+   "range": [
+    "2026-12-07",
+    "2026-12-13"
+   ],
+   "reports": 17,
+   "brokers": {
+    "Citi": 2,
+    "Goldman Sachs": 11,
+    "Nomura": 4
+   },
+   "tags": [
+    "中古車",
+    "中國",
+    "中東",
+    "亞股",
+    "人工智慧",
+    "人民幣",
+    "併購",
+    "出口管制",
+    "前瞻指引",
+    "半導體",
+    "印度",
+    "原油",
+    "台灣",
+    "地方政府債",
+    "天然氣",
+    "央行溝通",
+    "巴塞爾協定",
+    "巴西",
+    "房地產",
+    "房貸",
+    "投資級信用",
+    "指數納入資格",
+    "新興市場",
+    "日圓",
+    "日本",
+    "日本銀行",
+    "日股",
+    "期中選舉",
+    "東南亞",
+    "槓桿貸款",
+    "歐洲",
+    "歐洲央行",
+    "法國",
+    "消費",
+    "液化天然氣",
+    "煉油產能",
+    "監理",
+    "美國",
+    "美股",
+    "聯合政府",
+    "聯準會",
+    "荷莫茲海峽",
+    "荷蘭",
+    "記憶體",
+    "財政政策",
+    "資料中心",
+    "資本適足率",
+    "通膨",
+    "醫療費用",
+    "銀行股",
+    "韓國",
+    "馬來西亞",
+    "高收益債",
+    "點陣圖"
+   ],
+   "items": [
+    {
+     "slug": "2026-12-11-nomura-1335040",
+     "broker": "Nomura",
+     "title": "Economic Insights: US: Monthly Inflation Monitor",
+     "date": "2026-12-11",
+     "pages": 18,
+     "tags": [
+      "美國",
+      "聯準會",
+      "通膨",
+      "半導體",
+      "中古車"
+     ],
+     "chars": 3612,
+     "headline": "CPI 的上檔驚喜多半是雜訊，但 3% 以上的核心 PCE 仍撐住聯準會一、三月再升息",
+     "title_source": "page_one",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-11-goldman-sachs-china",
+     "broker": "Goldman Sachs",
+     "title": "China: CEWC emphasizes risk prevention and points to continued fiscal consolidation",
+     "date": "2026-12-11",
+     "pages": 7,
+     "tags": [
+      "中國",
+      "財政政策",
+      "地方政府債",
+      "房地產",
+      "消費",
+      "人民幣"
+     ],
+     "chars": 2614,
+     "headline": "中央經濟工作會議要的是防風險與延續，不是大規模刺激，財政還會繼續收",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-11-citi-citipoint-asia",
+     "broker": "Citi",
+     "title": "Asia Trading Strategies",
+     "date": "2026-12-11",
+     "pages": 13,
+     "tags": [
+      "美股",
+      "亞股",
+      "財政政策",
+      "印度",
+      "日股",
+      "台灣"
+     ],
+     "chars": 3541,
+     "headline": "總經框架看美股到 2027 年 9 月仍有上行，標普比那斯達克划算，亞洲選印度與香港、避開日台",
+     "title_source": "page_one",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-10-nomura-1334953",
+     "broker": "Nomura",
+     "title": "ANCHOR REPORT: Malaysia equity strategy – 2027F outlook: choppy",
+     "date": "2026-12-10",
+     "pages": 91,
+     "tags": [
+      "馬來西亞",
+      "東南亞",
+      "新興市場",
+      "資料中心",
+      "聯合政府",
+      "銀行股"
+     ],
+     "chars": 4685,
+     "headline": "馬股估值已夠便宜，但資金外流、大選與資料中心退潮讓 2027 年只剩 7% 空間",
+     "title_source": "page_one",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-10-nomura-1334934",
+     "broker": "Nomura",
+     "title": "BOJ Watch: December Monetary Policy Meeting preview",
+     "date": "2026-12-10",
+     "pages": 9,
+     "tags": [
+      "日本",
+      "日本銀行",
+      "日圓",
+      "聯準會",
+      "前瞻指引",
+      "通膨"
+     ],
+     "chars": 2692,
+     "headline": "日銀 12 月升息至 1.50% 已無懸念，看點在植田如何不追聯準會連升、又不讓日圓再貶",
+     "title_source": "page_one",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-10-nomura-1334932",
+     "broker": "Nomura",
+     "title": "Global Macro Outlook 2027: Navigating the fogs of war and AI",
+     "date": "2026-12-10",
+     "pages": 122,
+     "tags": [
+      "美國",
+      "聯準會",
+      "人工智慧",
+      "原油",
+      "中國",
+      "日本銀行"
+     ],
+     "chars": 4611,
+     "headline": "野村把 2027 年押在 AI 撐住、油價回落：美國第五年高於趨勢成長、聯準會再升兩碼，但它自己說這次的信心低於往常",
+     "title_source": "page_one",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-10-goldman-sachs-usa",
+     "broker": "Goldman Sachs",
+     "title": "USA: Core CPI Somewhat Above Expectations but PCE-Relevant Components on Net in Line With Our Prior Expectations; Estimating 0.18% for Novem",
+     "date": "2026-12-10",
+     "pages": 5,
+     "tags": [
+      "美國",
+      "通膨",
+      "聯準會",
+      "醫療費用"
+     ],
+     "chars": 2620,
+     "headline": "11 月核心 CPI 的上緣驚喜幾乎全來自旅館，換算成核心 PCE 後仍是 0.18%，3 月最後一次升息的判斷不變",
+     "title_source": "pdf_meta",
+     "title_confident": false
+    },
+    {
+     "slug": "2026-12-10-goldman-sachs-commodity-analyst",
+     "broker": "Goldman Sachs",
+     "title": "Commodity Analyst: Energy Supply Adaptation Outweighs Attacks (For Now)",
+     "date": "2026-12-10",
+     "pages": 9,
+     "tags": [
+      "中東",
+      "原油",
+      "液化天然氣",
+      "煉油產能",
+      "荷莫茲海峽"
+     ],
+     "chars": 2833,
+     "headline": "波斯灣能源出口靠「時間」自我修復，油輪攻擊已失去解釋力——但設施若再被打，模型就不適用",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-10-goldman-sachs-americas-banks",
+     "broker": "Goldman Sachs",
+     "title": "Americas Banks: Regional: Agencies release finalized Basel III reproposal - impact to capital largely unchanged",
+     "date": "2026-12-10",
+     "pages": 9,
+     "tags": [
+      "美國",
+      "銀行股",
+      "監理",
+      "巴塞爾協定",
+      "資本適足率",
+      "房貸"
+     ],
+     "chars": 2714,
+     "headline": "巴塞爾三定案版讓區域銀行的風險性資產減幅維持 5.2%，結構換了但對資本的利多沒變",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-10-citi-us-economics",
+     "broker": "Citi",
+     "title": "US Economics: Details of November CPI favorable for slowing inflation",
+     "date": "2026-12-10",
+     "pages": 11,
+     "tags": [
+      "美國",
+      "通膨",
+      "聯準會",
+      "房地產",
+      "前瞻指引"
+     ],
+     "chars": 3593,
+     "headline": "十一月核心 CPI 高於預期，但多出來的部分幾乎都是飯店房價；房租放緩，花旗仍看 2027 年中通膨明顯降溫",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-09-goldman-sachs-us-daily",
+     "broker": "Goldman Sachs",
+     "title": "US Daily: December FOMC Recap: Hawkish Dots, but the Pace Is Still an Open Question",
+     "date": "2026-12-09",
+     "pages": 7,
+     "tags": [
+      "美國",
+      "聯準會",
+      "點陣圖",
+      "通膨",
+      "央行溝通"
+     ],
+     "chars": 2664,
+     "headline": "點陣圖比預期鷹得多，但高盛仍押 3 月是最後一次升息，關鍵在升息節奏而非終點",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-09-goldman-sachs-top-of-mind",
+     "broker": "Goldman Sachs",
+     "title": "Top of Mind: Election reflections",
+     "date": "2026-12-09",
+     "pages": 24,
+     "tags": [
+      "美國",
+      "期中選舉",
+      "財政政策",
+      "醫療費用",
+      "法國",
+      "巴西"
+     ],
+     "chars": 3506,
+     "headline": "民主黨大勝換到的是財政截止日的談判籌碼，不是政策翻轉；市場該盯的是各國的財政紀律",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-09-goldman-sachs-global-credit-trader",
+     "broker": "Goldman Sachs",
+     "title": "Global Credit Trader: Assessing the Scope for 'CCC Contagion'",
+     "date": "2026-12-09",
+     "pages": 31,
+     "tags": [
+      "美國",
+      "歐洲",
+      "高收益債",
+      "槓桿貸款",
+      "投資級信用",
+      "人工智慧"
+     ],
+     "chars": 4511,
+     "headline": "CCC 債的落後是個別公司的病，不是整個信用市場要被傳染的警訊",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-09-goldman-sachs-european-economics-analyst",
+     "broker": "Goldman Sachs",
+     "title": "European Economics Analyst: ECB Preview—Lagarde's Last Hike",
+     "date": "2026-12-09",
+     "pages": 12,
+     "tags": [
+      "歐洲央行",
+      "歐洲",
+      "通膨",
+      "天然氣",
+      "前瞻指引"
+     ],
+     "chars": 3562,
+     "headline": "歐洲央行十二月升息是這一輪最後一次：幕僚預測會把三月升息留在桌上，但高盛自家的成長與通膨預測更弱，不支持再升",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-09-goldman-sachs-europe-technology",
+     "broker": "Goldman Sachs",
+     "title": "Europe Technology: Semiconductors: FAQs regarding proposed China equipment restrictions for European Semicap",
+     "date": "2026-12-09",
+     "pages": 8,
+     "tags": [
+      "出口管制",
+      "半導體",
+      "歐洲",
+      "荷蘭",
+      "中國",
+      "美國"
+     ],
+     "chars": 2621,
+     "headline": "美國 MATCH 法案若照現行版本落地，ASML 2028 年約 5%–10% 營收受衝擊，但多數會轉往中國以外地區補回",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-09-goldman-sachs-asian-equity-perspectives",
+     "broker": "Goldman Sachs",
+     "title": "Asian Equity Perspectives: Feedback on the final stretch",
+     "date": "2026-12-09",
+     "pages": 10,
+     "tags": [
+      "亞股",
+      "韓國",
+      "記憶體",
+      "日本",
+      "印度",
+      "指數納入資格"
+     ],
+     "chars": 2662,
+     "headline": "投資人砍完部位只想平安過年，但 2027 年的壞消息已經反映在價格裡，AI 硬體與韓國仍值得買",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-09-goldman-sachs-americas-pipelines-and-mlps",
+     "broker": "Goldman Sachs",
+     "title": "Americas Pipelines and MLPs: 2027 LNG Margins Still Robust Despite Recent Moderation in Global Gas Prices - Buy VG, GLNG, LNG, EE",
+     "date": "2026-12-09",
+     "pages": 14,
+     "tags": [
+      "美國",
+      "液化天然氣",
+      "天然氣",
+      "中東",
+      "歐洲",
+      "併購"
+     ],
+     "chars": 3827,
+     "headline": "全球氣價自 10 月高點回落三成，美國 LNG 的 2027 年現貨利差仍是衝突前近四倍，VG、GLNG、LNG、EE 維持買進",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    }
+   ],
+   "file": "data/2026-12-13.json"
+  },
+  {
    "date": "2026-11-29",
    "week": "2026-W48",
    "range": [
@@ -5246,7 +5635,7 @@
   }
  ],
  "title": "外資報告週摘",
- "updated": "2026-12-06T15:29:39+00:00",
- "updatedLabel": "12/6 23:29",
- "count": 18
+ "updated": "2026-12-13T15:24:14+00:00",
+ "updatedLabel": "12/13 23:24",
+ "count": 19
 }
