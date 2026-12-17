@@ -71,6 +71,8 @@ main{padding:22px 0 70px}
 .meta{font-size:13px;color:var(--faint);display:flex;gap:9px;flex-wrap:wrap;
   align-items:center;margin-bottom:5px}
 .bk{color:#0b0b0b;background:var(--site);font-weight:800;padding:0 7px}
+/* 報告類型（摩根士丹利第一頁的 Update／Idea／Foundation，2026-12-17）。別家沒有這個欄位就不畫。 */
+.rt{border:1px solid currentColor;font-weight:700;padding:0 5px;line-height:1.35}
 .card h3{margin:0 0 6px;font-size:17px;font-weight:800;line-height:1.5}
 /* 標題沒取到真實值時掛的記號。**它該顯眼，因為它代表資料層有一份沒認出來** —— 
    一個安靜的檔名標題看起來就是一個好標題，那正是要避免的。 */
@@ -301,7 +303,7 @@ function matches(it){
   for(const t of sel.tag) if(!(it.tags||[]).includes(t)) return false;
   if(sel.broker.size && !sel.broker.has(it.broker)) return false;
   if(S.q){
-    const hay = [pretty(it.title),it.broker,it.headline,...(it.tags||[])].join(" ").toLowerCase();
+    const hay = [pretty(it.title),it.broker,it.headline,it.report_type,it.topic,it.region,...(it.tags||[])].join(" ").toLowerCase();
     if(!hay.includes(S.q.toLowerCase())) return false;
   }
   return true;
@@ -310,6 +312,8 @@ function matches(it){
 function card(d,it){
   return `<div class="card" data-go="${esc(d.date)}|${esc(it.slug)}">
     <div class="meta"><span class="bk">${esc(it.broker||"")}</span>
+      ${it.report_type?`<span class="rt">${esc(it.report_type)}</span>`:""}
+      ${it.region?`<span>${esc(it.region)}</span>`:""}
       <span>${esc(it.date||"")}</span><span>${it.pages||"?"} 頁</span>
       <span>${(it.chars||0).toLocaleString()} 字</span></div>
     <h3>${esc(pretty(it.title))}${it.title_source==="filename"
@@ -501,7 +505,10 @@ async function showReport(date, slug){
   m.innerHTML = `<span class="back" id="bk">← 回列表</span>
    <article>
     <div class="sub"><span class="bk">${esc(r.broker||"")}</span>
-      ${r.product?`<span>${esc(r.product)}${r.issue?` #${esc(r.issue)}`:""}</span>`:""}
+      ${r.report_type?`<span class="rt">${esc(r.report_type)}</span>`:""}
+      ${r.topic
+        ? `<span>${esc(r.topic)}${r.region?`｜${esc(r.region)}`:""}</span>`
+        : (r.product?`<span>${esc(r.product)}${r.issue?` #${esc(r.issue)}`:""}</span>`:"")}
       <span>${esc(r.date||"")}</span><span>${r.pages||"?"} 頁</span>
       <span${bandCls(r)}>${(r.summary_chars||0).toLocaleString()} 字${bandNote(r)}</span>
       <span>${esc(d.week||"")}</span></div>
