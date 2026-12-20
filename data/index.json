@@ -3291,9 +3291,9 @@
     "2026-09-14",
     "2026-09-20"
    ],
-   "reports": 50,
+   "reports": 60,
    "brokers": {
-    "Citi": 8,
+    "Citi": 18,
     "Goldman Sachs": 13,
     "Nomura": 29
    },
@@ -3308,6 +3308,7 @@
     "人民幣",
     "供應鏈",
     "俄羅斯",
+    "先買後付",
     "光通訊",
     "公司治理",
     "前瞻指引",
@@ -3323,6 +3324,7 @@
     "外匯選擇權",
     "央行溝通",
     "巴西",
+    "庫藏股",
     "戰略石油儲備",
     "房地產",
     "投資級信用",
@@ -3330,10 +3332,12 @@
     "拉丁美洲",
     "指數納入資格",
     "新加坡",
+    "旅遊",
     "日圓",
     "日本",
     "日本銀行",
     "期中選舉",
+    "東南亞",
     "歐元",
     "歐洲",
     "歐洲央行",
@@ -3341,27 +3345,33 @@
     "消費",
     "澳幣",
     "澳洲",
+    "澳洲央行",
     "生技製藥",
     "生產力",
     "產業政策",
     "監理",
     "石油庫存",
+    "礦業",
     "移民",
     "紐幣",
     "紐西蘭",
+    "線上分類廣告",
     "美元",
     "美國",
     "美國公債",
     "美國財政部",
     "美股",
     "聯準會",
+    "航太",
     "英格蘭銀行",
+    "記憶體",
     "財政政策",
     "資料中心",
     "資產管理",
     "軟體",
     "通膨",
     "運動博弈",
+    "運輸股",
     "醫療器材",
     "金融科技",
     "銀行股",
@@ -4082,6 +4092,114 @@
      "title_confident": true
     },
     {
+     "slug": "2026-09-16-citi-us-semiconductors-ai-infra-summit-day-2-the-network-is-the-c",
+     "broker": "Citi",
+     "title": "US Semiconductors: AI Infra Summit Day 2: The Network Is the Computer",
+     "date": "2026-09-16",
+     "pages": 10,
+     "tags": [
+      "美國",
+      "半導體",
+      "資料中心",
+      "記憶體",
+      "人工智慧"
+     ],
+     "chars": 2982,
+     "headline": "AI 基礎設施的下一段擴張，瓶頸不在算力，而在記憶體與網路",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-09-16-citi-us-airlines-chart-of-the-day-trimming-capacity-isnt-enough",
+     "broker": "Citi",
+     "title": "US Airlines: Chart of the Day: Trimming Capacity Isn't Enough",
+     "date": "2026-09-16",
+     "pages": 10,
+     "tags": [
+      "美國",
+      "美股",
+      "運輸股",
+      "旅遊",
+      "原油"
+     ],
+     "chars": 2738,
+     "headline": "航空公司只是「修剪」運能，股價就還見不到底",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-09-16-citi-us-aerospace-defense-chart-of-the-day-ba-fcf-conservatism-no",
+     "broker": "Citi",
+     "title": "US Aerospace & Defense: Chart of the Day: BA FCF Conservatism Not A Surprise",
+     "date": "2026-09-16",
+     "pages": 11,
+     "tags": [
+      "美國",
+      "航太",
+      "美股",
+      "原油",
+      "供應鏈"
+     ],
+     "chars": 3696,
+     "headline": "波音 2027 年自由現金流共識仍偏高，但市場早已預期，花旗照樣偏好波音這類原廠股",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-09-16-citi-seek-limited-sekax-buy-job-listings-tracking-better-than-our",
+     "broker": "Citi",
+     "title": "Seek Limited (SEK.AX): Job listings tracking better than our forecasts but further rate hikes a headwind",
+     "date": "2026-09-16",
+     "pages": 13,
+     "tags": [
+      "澳洲",
+      "勞動市場",
+      "人工智慧",
+      "澳洲央行",
+      "線上分類廣告"
+     ],
+     "chars": 3792,
+     "headline": "徵才廣告跌得比預期淺，但再升息兩次讓下半年風險偏向下行",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-09-16-citi-generac-holdings-gnrcn-gnrcs-second-hyperscaler-is-here-and-",
+     "broker": "Citi",
+     "title": "Generac Holdings (GNRC.N): GNRC's Second Hyperscaler Is Here, and It's AMZN",
+     "date": "2026-09-16",
+     "pages": 11,
+     "tags": [
+      "美國",
+      "資料中心",
+      "電力",
+      "人工智慧",
+      "美股"
+     ],
+     "chars": 3615,
+     "headline": "亞馬遜這張訂單遠大於市場預期，但盤後股價已經把它算得太滿",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-09-16-citi-dyno-nobel-dnlax-confident-ambitions-should-drive-outer-year",
+     "broker": "Citi",
+     "title": "Dyno Nobel (DNL.AX): Confident ambitions, should drive outer-year upgrades",
+     "date": "2026-09-16",
+     "pages": 11,
+     "tags": [
+      "澳洲",
+      "美國",
+      "國防",
+      "原物料",
+      "礦業"
+     ],
+     "chars": 3675,
+     "headline": "公司把 FY31 EBIT 野心喊到 8 億澳元、比市場高近三成，花旗認為外年預估該往上修，但它自己的數字還沒動",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
      "slug": "2026-09-16-citi-20260916",
      "broker": "Citi",
      "title": "Ciena (CIEN.K): Investor Event Takeaways - Positive",
@@ -4241,6 +4359,78 @@
      ],
      "chars": 3831,
      "headline": "強供給救不了弱需求：工業生產超預期，高盛仍下修中國第三季 GDP",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-09-15-citi-trip-com-group-ltd-tcom-o-2q26-revs-in-line-while-adj-op-was",
+     "broker": "Citi",
+     "title": "Trip.com Group Ltd (TCOM.O): 2Q26 Revs in line While Adj. OP Was Decent Beat",
+     "date": "2026-09-15",
+     "pages": 11,
+     "tags": [
+      "中國",
+      "美股",
+      "旅遊",
+      "監理",
+      "原油"
+     ],
+     "chars": 3625,
+     "headline": "營收只是持平，但罰款之外的獲利率打敗預期，花旗認為攜程這一季交得出去",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-09-15-citi-infratil-limited-ift-nz-ift-investor-day-initial-thoughts-up",
+     "broker": "Citi",
+     "title": "Infratil Limited (IFT.NZ): IFT Investor day initial thoughts: Upgrades to EBITDA guidance, Longroad DC pipeline and new CDC contract",
+     "date": "2026-09-15",
+     "pages": 13,
+     "tags": [
+      "紐西蘭",
+      "澳洲",
+      "資料中心",
+      "人工智慧",
+      "電力",
+      "美國"
+     ],
+     "chars": 3587,
+     "headline": "投資人日把 Infratil 的成長從「CDC 單引擎」擴成「CDC 加 Longroad 資料中心電力」雙軸，花旗預期股價正面反應",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-09-15-citi-grab-holdings-ltd-grabo-atome-acquisition-management-call-ta",
+     "broker": "Citi",
+     "title": "Grab Holdings Ltd (GRAB.O): Atome Acquisition Management Call Takeaways",
+     "date": "2026-09-15",
+     "pages": 17,
+     "tags": [
+      "東南亞",
+      "金融科技",
+      "先買後付",
+      "庫藏股"
+     ],
+     "chars": 3909,
+     "headline": "買下 Atome 比自建消費信貸更划算，但股價得等整合交出成績，短線靠回購撐盤",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-09-15-citi-china-otas-assessment-on-administrative-guidance-meeting-by-",
+     "broker": "Citi",
+     "title": "China OTAs: Assessment on Administrative Guidance Meeting by SAMR and MCT on Online Hotel Booking Platforms",
+     "date": "2026-09-15",
+     "pages": 10,
+     "tags": [
+      "中國",
+      "監理",
+      "消費",
+      "電子商務",
+      "旅遊"
+     ],
+     "chars": 2747,
+     "headline": "監管把矛頭從攜程擴大到全體訂房平台，但攜程不是這次的主要對象，花旗維持買進",
      "title_source": "pdf_meta",
      "title_confident": true
     },
@@ -6559,7 +6749,7 @@
   }
  ],
  "title": "外資報告週摘",
- "updated": "2026-12-20T15:45:22+00:00",
- "updatedLabel": "12/20 23:45",
+ "updated": "2026-12-20T23:08:19+00:00",
+ "updatedLabel": "12/21 07:08",
  "count": 20
 }
