@@ -387,9 +387,9 @@ async function wall(){
 }
 
 function stanceCard(it, today){
-  const overdue = it.status === "觀察中" && it.due && it.due < today;
-  const bd = overdue ? `<span class="badge due">已到期待判　${esc(it.due)}</span>`
-                     : `<span class="badge">${esc(it.status)}</span>`;
+  // 2026-12-20 驗證退場：不再顯示到期日與「觀察中」；已判的舊判決照舊顯示
+  const bd = (it.status && it.status !== "觀察中")
+    ? `<span class="badge">${esc(it.status)}</span>` : "";
   return `<div class="st">
     <div class="m"><span class="bk">${esc(it.broker||"")}</span>
       <span>${esc(it.date||"")}</span>
@@ -431,13 +431,11 @@ async function showWall(){
   const by = {};
   for(const i of items) (by[i.theme||"（未分組）"] ||= []).push(i);
   const themes = Object.keys(by).sort((a,b)=> by[b].length-by[a].length);
-  const overdue = items.filter(i=>i.status==="觀察中" && i.due && i.due<today).length;
   let h = `<p class="count">共 <b>${items.length}</b> 筆分析師原句　·　${themes.length} 個主題`
-    + (overdue?`　·　<b style="color:var(--accent)">${overdue} 筆已到期待判</b>`:"")
     + (S.q?`<span class="clear" id="clr">清除搜尋</span>`:"") + `</p>`;
   h += `<p style="color:var(--muted);font-size:13px;margin:-6px 0 18px">
     <b>這一頁是這個庫唯一可以被驗證的一層</b> —— 精華與圖是我們做的，只有這些句子是分析師說的。
-    每一筆到期後要回頭判它應驗了沒。</p>`;
+    每一句都對得上報告原文。2026-12-20 起不再回頭判決，先前已判的保留判決紀錄。</p>`;
   for(const t of themes){
     h += `<div class="th-grp"><h2>${esc(t)}</h2><span class="n">${by[t].length} 筆</span></div>`;
     h += by[t].sort((a,b)=>(b.date||"").localeCompare(a.date||""))
