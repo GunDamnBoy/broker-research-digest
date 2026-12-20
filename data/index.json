@@ -1,6 +1,930 @@
 {
  "days": [
   {
+   "date": "2026-12-20",
+   "week": "2026-W51",
+   "range": [
+    "2026-12-14",
+    "2026-12-20"
+   ],
+   "reports": 43,
+   "brokers": {
+    "Citi": 7,
+    "Goldman Sachs": 14,
+    "Morgan Stanley": 17,
+    "Nomura": 5
+   },
+   "tags": [
+    "中國",
+    "中東",
+    "主權債",
+    "亞股",
+    "人工智慧",
+    "併購",
+    "供應鏈",
+    "光通訊",
+    "出口管制",
+    "前瞻指引",
+    "勞動市場",
+    "半導體",
+    "印度",
+    "印度央行",
+    "原油",
+    "台灣",
+    "國防",
+    "墨西哥",
+    "天然氣",
+    "央行溝通",
+    "巴西",
+    "庫藏股",
+    "後量子密碼",
+    "德國",
+    "房地產",
+    "房貸",
+    "投資級信用",
+    "拉丁美洲",
+    "新台幣",
+    "新興市場",
+    "日圓",
+    "日本",
+    "日本銀行",
+    "日股",
+    "期中選舉",
+    "極紫外光微影",
+    "歐元",
+    "歐洲",
+    "歐洲央行",
+    "殖利率曲線",
+    "消費",
+    "監理",
+    "私募債",
+    "美元",
+    "美國",
+    "美國公債",
+    "美股",
+    "聯準會",
+    "英國",
+    "英格蘭銀行",
+    "記憶體",
+    "財政政策",
+    "資料中心",
+    "軟體",
+    "通膨",
+    "金融股",
+    "銀行股",
+    "關稅",
+    "電力",
+    "電動車",
+    "韓國",
+    "高收益債"
+   ],
+   "items": [
+    {
+     "slug": "2026-12-18-nomura-1336019",
+     "broker": "Nomura",
+     "title": "Tekscend Photomask: Tour of Asaka plant: Evidence of competitiveness in EUV masks",
+     "date": "2026-12-18",
+     "pages": 8,
+     "tags": [
+      "日本",
+      "半導體",
+      "極紫外光微影",
+      "日股"
+     ],
+     "chars": 2655,
+     "headline": "朝霞廠參訪給的是 EUV 光罩精密加工實力的現場佐證，評等與目標價不動",
+     "title_source": "page_one",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-17-nomura-1336000",
+     "broker": "Nomura",
+     "title": "Asia Insights: Taiwan: CBC delivers a 12.5bp rate hike",
+     "date": "2026-12-17",
+     "pages": 7,
+     "tags": [
+      "台灣",
+      "通膨",
+      "殖利率曲線",
+      "房貸",
+      "央行溝通",
+      "新台幣"
+     ],
+     "chars": 2671,
+     "headline": "台灣央行這次升息不是一次性的提前動作，政策重心已從保成長轉向穩物價",
+     "title_source": "page_one",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-17-nomura-1335870",
+     "broker": "Nomura",
+     "title": "Matsuzawa Morning Report: Relative central bank hawkishness: US > Japan > Europe",
+     "date": "2026-12-17",
+     "pages": 10,
+     "tags": [
+      "日本",
+      "日本銀行",
+      "聯準會",
+      "歐洲央行",
+      "日圓",
+      "殖利率曲線"
+     ],
+     "chars": 2612,
+     "headline": "日銀要繼續升息，前提反而是聯準會先停手",
+     "title_source": "page_one",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-17-morgan-stanley-yearahead-0001",
+     "broker": "Morgan Stanley",
+     "title": "Big Debates 2027: Key Investor Debates Likely to Drive Stocks in the Coming Year",
+     "date": "2026-12-17",
+     "pages": 80,
+     "tags": [
+      "拉丁美洲",
+      "巴西",
+      "墨西哥",
+      "人工智慧",
+      "銀行股",
+      "關稅"
+     ],
+     "chars": 4590,
+     "headline": "拉美 2027 的贏家是接得上全球 AI 資本支出的出口與基建，巴西內需股則會繼續失血",
+     "title_source": "pdf_meta",
+     "title_confident": true,
+     "report_type": "Idea",
+     "topic": "Big Debates 2027",
+     "region": "Latin America"
+    },
+    {
+     "slug": "2026-12-17-morgan-stanley-united-2139",
+     "broker": "Morgan Stanley",
+     "title": "US Economics: Credit card APR cap back in focus: Potential macro effects",
+     "date": "2026-12-17",
+     "pages": 8,
+     "tags": [
+      "美國",
+      "消費",
+      "監理",
+      "期中選舉",
+      "銀行股"
+     ],
+     "chars": 2630,
+     "headline": "利率上限救不了次級借款人：失去的信用額度比省下的利息大將近十倍",
+     "title_source": "pdf_meta",
+     "title_confident": true,
+     "report_type": "Idea",
+     "topic": "US Economics",
+     "region": "North America"
+    },
+    {
+     "slug": "2026-12-17-morgan-stanley-taiwan-1329",
+     "broker": "Morgan Stanley",
+     "title": "Taiwan: CBC Raises Rate to 2.125%",
+     "date": "2026-12-17",
+     "pages": 3,
+     "tags": [
+      "台灣",
+      "通膨",
+      "財政政策",
+      "半導體",
+      "人工智慧"
+     ],
+     "chars": 2610,
+     "headline": "台灣央行升到 2.125% 不是終點，通膨與財政加碼會逼它在 2027 年 6 月前再升到 2.25%",
+     "title_source": "pdf_meta",
+     "title_confident": true,
+     "report_type": "Update",
+     "topic": "Taiwan",
+     "region": "Asia Pacific"
+    },
+    {
+     "slug": "2026-12-17-morgan-stanley-rohm-1418",
+     "broker": "Morgan Stanley",
+     "title": "Rohm: 2027 Outlook: Improving SiC Profitability Remains Key",
+     "date": "2026-12-17",
+     "pages": 12,
+     "tags": [
+      "日本",
+      "日股",
+      "半導體",
+      "資料中心"
+     ],
+     "chars": 3508,
+     "headline": "羅姆的獲利修復靠非碳化矽撐住，碳化矽轉虧為盈會比公司規畫的慢",
+     "title_source": "pdf_meta",
+     "title_confident": true,
+     "report_type": "Update",
+     "topic": "Rohm (6963)",
+     "region": "Japan"
+    },
+    {
+     "slug": "2026-12-17-morgan-stanley-greater-0600",
+     "broker": "Morgan Stanley",
+     "title": "Greater China Technology Hardware: What a Potential Shift in the GPU Server Business Model Could Mean for Our Coverage",
+     "date": "2026-12-17",
+     "pages": 7,
+     "tags": [
+      "台灣",
+      "人工智慧",
+      "資料中心",
+      "出口管制",
+      "供應鏈"
+     ],
+     "chars": 2829,
+     "headline": "輝達若改成自己持有、出租整櫃伺服器，受惠的是鴻海與緯創，吃虧的是現在供貨給新雲端的華碩、技嘉、仁寶與和碩",
+     "title_source": "pdf_meta",
+     "title_confident": true,
+     "report_type": "Update",
+     "topic": "Greater China Technology Hardware",
+     "region": "Asia Pacific"
+    },
+    {
+     "slug": "2026-12-17-morgan-stanley-ememory-2000",
+     "broker": "Morgan Stanley",
+     "title": "eMemory Technology Inc: Ongoing growth for PUF; reiterate Top Pick",
+     "date": "2026-12-17",
+     "pages": 24,
+     "tags": [
+      "台灣",
+      "半導體",
+      "資料中心",
+      "美國",
+      "後量子密碼"
+     ],
+     "chars": 4226,
+     "headline": "硬體信任根正從成本變成接單門票，力旺的 PUF 會長成第二條權利金引擎，而市場仍低估它",
+     "title_source": "pdf_meta",
+     "title_confident": true,
+     "report_type": "Idea",
+     "topic": "eMemory Technology Inc",
+     "region": "Asia Pacific"
+    },
+    {
+     "slug": "2026-12-17-morgan-stanley-ecbpreview-2128",
+     "broker": "Morgan Stanley",
+     "title": "ECB Review: (Still) On The Way To A March Hike",
+     "date": "2026-12-17",
+     "pages": 19,
+     "tags": [
+      "歐洲",
+      "歐洲央行",
+      "通膨",
+      "殖利率曲線",
+      "歐元"
+     ],
+     "chars": 3648,
+     "headline": "歐洲央行三月還會再升一碼，但幕僚預測裡的黏性通膨多半會被數據修掉",
+     "title_source": "pdf_meta",
+     "title_confident": true,
+     "report_type": "Idea",
+     "topic": "ECB Review",
+     "region": "Europe"
+    },
+    {
+     "slug": "2026-12-17-morgan-stanley-dexerials-0630",
+     "broker": "Morgan Stanley",
+     "title": "Dexerials: Outlook Reset; Downgrade to EW",
+     "date": "2026-12-17",
+     "pages": 16,
+     "tags": [
+      "日本",
+      "日股",
+      "半導體",
+      "光通訊",
+      "記憶體"
+     ],
+     "chars": 3666,
+     "headline": "便宜不是買進理由：記憶體缺貨與 InP 基板兩道瓶頸短期解不開，Dexerials 的獲利共識還得往下走",
+     "title_source": "pdf_meta",
+     "title_confident": true,
+     "report_type": "Idea",
+     "topic": "Dexerials (4980)",
+     "region": "Japan"
+    },
+    {
+     "slug": "2026-12-17-goldman-sachs-usa",
+     "broker": "Goldman Sachs",
+     "title": "USA: Core Import Prices Significantly Above Expectations; Estimating 0.22% for November PCE; Housing Starts Below Consensus Expectations; Lo",
+     "date": "2026-12-17",
+     "pages": 9,
+     "tags": [
+      "美國",
+      "通膨",
+      "人工智慧",
+      "房地產",
+      "勞動市場",
+      "聯準會"
+     ],
+     "chars": 2613,
+     "headline": "AI 硬體進口價格把核心通膨再往上頂，房市則照預期被高利率壓住",
+     "title_source": "pdf_meta",
+     "title_confident": false
+    },
+    {
+     "slug": "2026-12-17-goldman-sachs-top-of-mind",
+     "broker": "Goldman Sachs",
+     "title": "Top of Mind: 2026: 3 themes in charts",
+     "date": "2026-12-17",
+     "pages": 47,
+     "tags": [
+      "美國",
+      "聯準會",
+      "原油",
+      "人工智慧",
+      "私募債",
+      "軟體"
+     ],
+     "chars": 4597,
+     "headline": "2026 年三大主題都在加深投資人的憂慮，高盛把年終最大的問號留給 AI 投資週期能不能撐下去",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-17-goldman-sachs-tokyo-seimitsu-7729t",
+     "broker": "Goldman Sachs",
+     "title": "Tokyo Seimitsu (7729.T: ) Conf. call: SPE orders strong but expectations for FY3: 28 earnings still unlikely to rise; maintain cautious stance",
+     "date": "2026-12-17",
+     "pages": 8,
+     "tags": [
+      "日本",
+      "半導體",
+      "日股",
+      "中國",
+      "出口管制",
+      "供應鏈"
+     ],
+     "chars": 2707,
+     "headline": "訂單旺不等於獲利上修：產能與零件卡住東京精密的出貨，估值也還沒回到歷史底部",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-17-goldman-sachs-taiwan",
+     "broker": "Goldman Sachs",
+     "title": "Taiwan: CBC Raises Policy Rate by 12.5bp as Expected on Broadening Inflation Pressures",
+     "date": "2026-12-17",
+     "pages": 6,
+     "tags": [
+      "台灣",
+      "通膨",
+      "央行溝通",
+      "房地產",
+      "人工智慧"
+     ],
+     "chars": 2612,
+     "headline": "台灣央行這次半碼升息是預防性的，高盛預期 2027 年第二季前再升兩個半碼、終點 2.375%",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-17-goldman-sachs-strategy-in-style",
+     "broker": "Goldman Sachs",
+     "title": "Strategy in Style: Implementing styles, themes and industry views with baskets",
+     "date": "2026-12-17",
+     "pages": 70,
+     "tags": [
+      "歐洲",
+      "人工智慧",
+      "併購",
+      "德國",
+      "英國",
+      "財政政策"
+     ],
+     "chars": 4449,
+     "headline": "2027 年歐股獲利放緩、分化不減，高盛要投資人用籃子精準下注：循環與防禦混搭、偏向成長、押併購與德國財政",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-17-goldman-sachs-global-economics-wrap-up",
+     "broker": "Goldman Sachs",
+     "title": "Global Economics Wrap-Up: December 17, 2026",
+     "date": "2026-12-17",
+     "pages": 9,
+     "tags": [
+      "美國",
+      "聯準會",
+      "人工智慧",
+      "歐洲央行",
+      "英格蘭銀行",
+      "中國"
+     ],
+     "chars": 2868,
+     "headline": "金融條件收緊讓美國 2027 年成長降到 2%，但聯準會仍要在一月升最後一碼",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-17-goldman-sachs-european-daily",
+     "broker": "Goldman Sachs",
+     "title": "European Daily: BoE Recap—MPC Surprises with a Hold",
+     "date": "2026-12-17",
+     "pages": 6,
+     "tags": [
+      "英國",
+      "英格蘭銀行",
+      "通膨",
+      "勞動市場",
+      "天然氣",
+      "前瞻指引"
+     ],
+     "chars": 2607,
+     "headline": "英央這次不升是暫停而非轉向：二月大概率升到 4.25%，之後整個 2027 年按兵不動",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-17-goldman-sachs-ctbc-financial-holdings-2891tw",
+     "broker": "Goldman Sachs",
+     "title": "CTBC Financial Holdings (2891.TW: ) Announces intention to acquire EnTie Bank",
+     "date": "2026-12-17",
+     "pages": 8,
+     "tags": [
+      "台灣",
+      "銀行股",
+      "金融股",
+      "併購"
+     ],
+     "chars": 2679,
+     "headline": "中信金以 0.86 倍淨值收購安泰銀：價格不貴、體量不到一成，高盛照樣維持買進",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-17-citi-us",
+     "broker": "Citi",
+     "title": "US Economics: The Daily Update - Fed hikes despite market expecting 2% inflation",
+     "date": "2026-12-17",
+     "pages": 9,
+     "tags": [
+      "美國",
+      "聯準會",
+      "通膨",
+      "原油",
+      "房地產",
+      "勞動市場"
+     ],
+     "chars": 2724,
+     "headline": "聯準會盯著 3.3% 的核心 PCE 升息，花旗認為市場隱含的 2% 通膨會讓焦點在明年轉向降息",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-17-citi-taiwan",
+     "broker": "Citi",
+     "title": "Taiwan Economics: Policy Rate Tightening Cycle Finally Started",
+     "date": "2026-12-17",
+     "pages": 13,
+     "tags": [
+      "台灣",
+      "央行溝通",
+      "通膨",
+      "人工智慧",
+      "房貸",
+      "出口管制"
+     ],
+     "chars": 3536,
+     "headline": "台灣的升息循環已經開跑：AI 撐住成長、通膨擴散，央行會一路緩升到 2.375%",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-17-citi-samsung",
+     "broker": "Citi",
+     "title": "Samsung Electronics (005930.KS): 4Q26E Preview: Lower Earnings on Softer Memory Outlook",
+     "date": "2026-12-17",
+     "pages": 16,
+     "tags": [
+      "韓國",
+      "記憶體",
+      "半導體",
+      "人工智慧",
+      "出口管制",
+      "中國"
+     ],
+     "chars": 3650,
+     "headline": "中國需求讓記憶體在 2027 年上半年先轉弱，但花旗認為下半年會由 MATCH 法案與 AI 推論拉回來，三星目標價砍到 30 萬韓元仍維持買進",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-17-citi-nitto",
+     "broker": "Citi",
+     "title": "Nitto Boseki (3110.T): Takeaways from roundtable with President Hayashi",
+     "date": "2026-12-17",
+     "pages": 11,
+     "tags": [
+      "日本",
+      "日股",
+      "半導體",
+      "人工智慧",
+      "資料中心",
+      "供應鏈"
+     ],
+     "chars": 3574,
+     "headline": "日東紡的瓶頸是蓋得不夠快，不是賣不掉：需求兩倍於產能，漲價擴及 NE／NER 玻璃",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-17-citi-japan",
+     "broker": "Citi",
+     "title": "Japan Precision Equipment and SPE: Trade Data Tracker (November 2026 preliminary)",
+     "date": "2026-12-17",
+     "pages": 12,
+     "tags": [
+      "日本",
+      "半導體",
+      "日股",
+      "台灣",
+      "韓國"
+     ],
+     "chars": 3513,
+     "headline": "十一月貿易數據替愛德萬加分、替 Screen 扣分",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-17-citi-high",
+     "broker": "Citi",
+     "title": "Kioxia Holdings (285A.T): Still Buy/High Risk: DC demand strong, discount set to unwind",
+     "date": "2026-12-17",
+     "pages": 17,
+     "tags": [
+      "日本",
+      "半導體",
+      "記憶體",
+      "資料中心",
+      "庫藏股",
+      "日股"
+     ],
+     "chars": 3709,
+     "headline": "鎧俠的折價來自股東回饋落後，不是資料中心需求轉弱；買回提前上路，折價就會收斂",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-17-citi-asia",
+     "broker": "Citi",
+     "title": "Asia Pacific: Cross-Asset Connections",
+     "date": "2026-12-17",
+     "pages": 12,
+     "tags": [
+      "中國",
+      "印度",
+      "印度央行",
+      "亞股",
+      "銀行股",
+      "人工智慧"
+     ],
+     "chars": 3514,
+     "headline": "中國新經濟見頂、星洲銀行轉入下行，花旗只在印度與少數個股保留多頭",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-16-nomura-1335727",
+     "broker": "Nomura",
+     "title": "China semiconductor equipment: Expect more advanced logic capacity build-out",
+     "date": "2026-12-16",
+     "pages": 10,
+     "tags": [
+      "中國",
+      "半導體",
+      "出口管制",
+      "記憶體",
+      "供應鏈"
+     ],
+     "chars": 2754,
+     "headline": "出口管制把中國先進邏輯擴產推得比預期更快，野村把北方華創排序上調，但頭號推薦仍押記憶體曝險高的拓荊與中微",
+     "title_source": "page_one",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-16-nomura-1335687",
+     "broker": "Nomura",
+     "title": "Japan SPE sector: Update on the NDAA: The NDAA itself may not get passed",
+     "date": "2026-12-16",
+     "pages": 7,
+     "tags": [
+      "日本",
+      "美國",
+      "半導體",
+      "出口管制",
+      "國防",
+      "中東"
+     ],
+     "chars": 2654,
+     "headline": "MATCH 法案可能隨 NDAA 一起作廢，日本設備股的管制壓力或許延後，但不確定性不會因此消失",
+     "title_source": "page_one",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-16-morgan-stanley-taiwan-0735",
+     "broker": "Morgan Stanley",
+     "title": "Taiwan Union Technology Corporation: Reports Preliminary November Profits",
+     "date": "2026-12-16",
+     "pages": 9,
+     "tags": [
+      "台灣",
+      "人工智慧",
+      "資料中心",
+      "光通訊",
+      "供應鏈"
+     ],
+     "chars": 2697,
+     "headline": "台燿十一月獲利只交出季度預估的三成，營收缺口意味第四季財測有下修風險",
+     "title_source": "pdf_meta",
+     "title_confident": true,
+     "report_type": "Update",
+     "topic": "Taiwan Union Technology Corporation",
+     "region": "Asia Pacific"
+    },
+    {
+     "slug": "2026-12-16-morgan-stanley-sumco-0630",
+     "broker": "Morgan Stanley",
+     "title": "SUMCO: Lower PT, Stay EW",
+     "date": "2026-12-16",
+     "pages": 17,
+     "tags": [
+      "日本",
+      "日股",
+      "半導體",
+      "人工智慧"
+     ],
+     "chars": 3581,
+     "headline": "300mm 晶圓會變緊但不會缺貨，SUMCO 只會巡航式回升，F12/28 營益比共識低一半",
+     "title_source": "pdf_meta",
+     "title_confident": true,
+     "report_type": "Update",
+     "topic": "SUMCO (3436)",
+     "region": "Japan"
+    },
+    {
+     "slug": "2026-12-16-morgan-stanley-shinetsu-0659",
+     "broker": "Morgan Stanley",
+     "title": "Shin-Etsu Chemical: Raising Earnings Forecasts on Strength in Electronics Materials",
+     "date": "2026-12-16",
+     "pages": 17,
+     "tags": [
+      "日本",
+      "日股",
+      "半導體",
+      "美國",
+      "房地產"
+     ],
+     "chars": 3703,
+     "headline": "電子材料撐起三年上修，信越化學約 9 倍 EV/EBITDA 的價位在中期看是低估",
+     "title_source": "pdf_meta",
+     "title_confident": true,
+     "report_type": "Idea",
+     "topic": "Shin-Etsu Chemical (4063)",
+     "region": "Japan"
+    },
+    {
+     "slug": "2026-12-16-morgan-stanley-meiko-2000",
+     "broker": "Morgan Stanley",
+     "title": "Meiko Electronics: Raise Price Target, Remain OW",
+     "date": "2026-12-16",
+     "pages": 17,
+     "tags": [
+      "日本",
+      "日股",
+      "資料中心",
+      "供應鏈",
+      "光通訊",
+      "人工智慧"
+     ],
+     "chars": 3611,
+     "headline": "名幸電子股價腰斬是錯殺：高階增層板的地緣優勢加上不只靠 AI 的產品組合，撐得起兩倍以上的目標價",
+     "title_source": "pdf_meta",
+     "title_confident": true,
+     "report_type": "Idea",
+     "topic": "Meiko Electronics (6787)",
+     "region": "Japan"
+    },
+    {
+     "slug": "2026-12-16-morgan-stanley-global-2347",
+     "broker": "Morgan Stanley",
+     "title": "Global Macro Commentary: December 16: Treasuries Sell Off on Risk and Oil Rebound",
+     "date": "2026-12-16",
+     "pages": 15,
+     "tags": [
+      "美國公債",
+      "殖利率曲線",
+      "美元",
+      "原油",
+      "歐洲",
+      "日本"
+     ],
+     "chars": 3628,
+     "headline": "股市與油價雙雙反彈抽走避險買盤，美債熊市陡峭；歐洲轉弱則把美元推上 20 個月高點",
+     "title_source": "pdf_meta",
+     "title_confident": true,
+     "report_type": "Update",
+     "topic": "Global Macro Commentary",
+     "region": "North America"
+    },
+    {
+     "slug": "2026-12-16-morgan-stanley-global-1138",
+     "broker": "Morgan Stanley",
+     "title": "Global Technology: BSP Rulings Require EDA licenses",
+     "date": "2026-12-16",
+     "pages": 7,
+     "tags": [
+      "美國",
+      "台灣",
+      "半導體",
+      "出口管制",
+      "軟體"
+     ],
+     "chars": 2671,
+     "headline": "美國把背面供電的 EDA 工具納管、台灣被劃出豁免名單，對 Cadence 與 Synopsys 是 FY27/28 的時程摩擦，不是成長問題",
+     "title_source": "pdf_meta",
+     "title_confident": true,
+     "report_type": "Update",
+     "topic": "Global Technology",
+     "region": "Europe"
+    },
+    {
+     "slug": "2026-12-16-morgan-stanley-global-0500",
+     "broker": "Morgan Stanley",
+     "title": "Global Technology: Is Terafab an opportunity or threat for EUV?",
+     "date": "2026-12-16",
+     "pages": 13,
+     "tags": [
+      "半導體",
+      "美國",
+      "歐洲",
+      "供應鏈",
+      "極紫外光微影"
+     ],
+     "chars": 3657,
+     "headline": "Terafab 第一代仍會買 ASML 整機，自由電子雷射頂多換掉光源、換不掉掃描機",
+     "title_source": "pdf_meta",
+     "title_confident": true,
+     "report_type": "Foundation",
+     "topic": "Global Technology",
+     "region": null
+    },
+    {
+     "slug": "2026-12-16-morgan-stanley-fortune-1230",
+     "broker": "Morgan Stanley",
+     "title": "Fortune Electric Co Ltd.: Intact Multiyear Structural Positives; Reiterate OW",
+     "date": "2026-12-16",
+     "pages": 12,
+     "tags": [
+      "台灣",
+      "美國",
+      "電力",
+      "資料中心"
+     ],
+     "chars": 3643,
+     "headline": "華城的結構性優勢沒變，交期與產能已把成長排到 2028 年，維持加碼並把目標價升到 NT$750",
+     "title_source": "pdf_meta",
+     "title_confident": true,
+     "report_type": "Idea",
+     "topic": "Fortune Electric Co Ltd.",
+     "region": "Asia Pacific"
+    },
+    {
+     "slug": "2026-12-16-morgan-stanley-asia-2139",
+     "broker": "Morgan Stanley",
+     "title": "Asia Economics: The Viewpoint: Why EMs are running wider trade deficits with China",
+     "date": "2026-12-16",
+     "pages": 9,
+     "tags": [
+      "中國",
+      "新興市場",
+      "印度",
+      "供應鏈",
+      "關稅",
+      "電動車"
+     ],
+     "chars": 2681,
+     "headline": "中國對新興市場的順差擴大，主要是新興市場自己在買，不是轉運到美國",
+     "title_source": "pdf_meta",
+     "title_confident": true,
+     "report_type": "Idea",
+     "topic": "Asia Economics",
+     "region": "Asia Pacific"
+    },
+    {
+     "slug": "2026-12-16-goldman-sachs-whats-top-of-mind-in-macro-research",
+     "broker": "Goldman Sachs",
+     "title": "What's Top of Mind in Macro Research: Earlier Fed hike and slower US growth, central bank meetings, EATS Index",
+     "date": "2026-12-16",
+     "pages": 7,
+     "tags": [
+      "美國",
+      "聯準會",
+      "人工智慧",
+      "美股",
+      "日本銀行",
+      "歐洲央行"
+     ],
+     "chars": 2782,
+     "headline": "AI 投資週期的耐久度成了美國成長的最大變數，高盛因此提前收尾升息、下修成長並轉向防禦",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-16-goldman-sachs-tsmc-2330tw",
+     "broker": "Goldman Sachs",
+     "title": "TSMC (2330.TW: ) GARP play, Technology leader; Buy",
+     "date": "2026-12-16",
+     "pages": 35,
+     "tags": [
+      "台灣",
+      "半導體",
+      "人工智慧",
+      "資料中心",
+      "中國"
+     ],
+     "chars": 4461,
+     "headline": "台積電跟著 AI 賣壓一起被修正，但技術與規模領先讓它在 2028 年 10.8 倍本益比成了合理價成長股",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-16-goldman-sachs-macro-at-a-glance",
+     "broker": "Goldman Sachs",
+     "title": "Macro at a Glance: Latest views and forecasts",
+     "date": "2026-12-16",
+     "pages": 7,
+     "tags": [
+      "美國",
+      "聯準會",
+      "歐洲央行",
+      "中國",
+      "人工智慧",
+      "中東"
+     ],
+     "chars": 2638,
+     "headline": "高盛把聯準會最後一次升息提前到 1 月，同時下修美國 2027 年成長、把衰退機率調高到 20%",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-16-goldman-sachs-global-market-views",
+     "broker": "Goldman Sachs",
+     "title": "Global Market Views: Growing Pains, Pain Growing",
+     "date": "2026-12-16",
+     "pages": 13,
+     "tags": [
+      "美國",
+      "人工智慧",
+      "聯準會",
+      "美國公債",
+      "美元",
+      "新興市場"
+     ],
+     "chars": 3689,
+     "headline": "AI 風險改成雙向定價、聯準會又被通膨綁住，2027 年初的平衡要靠債券與避險，不靠加碼股票",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-16-goldman-sachs-americas-technology",
+     "broker": "Goldman Sachs",
+     "title": "Americas Technology: Hardware: Hardware & networking 3Q26 market share and outlook update",
+     "date": "2026-12-16",
+     "pages": 24,
+     "tags": [
+      "美國",
+      "人工智慧",
+      "資料中心",
+      "美股"
+     ],
+     "chars": 3744,
+     "headline": "伺服器與儲存的爆量成長主要是漲價，研究機構的上修也押在價格而非出貨量",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    },
+    {
+     "slug": "2026-12-15-goldman-sachs-credit-notes",
+     "broker": "Goldman Sachs",
+     "title": "Credit Notes: Competing for capital—raising the price to refinance",
+     "date": "2026-12-15",
+     "pages": 11,
+     "tags": [
+      "美國",
+      "投資級信用",
+      "高收益債",
+      "主權債",
+      "新興市場",
+      "人工智慧"
+     ],
+     "chars": 3528,
+     "headline": "AI 專案融資擠進中段天期，會把所有發行人的再融資價格推高，但不足以讓指數利差失守",
+     "title_source": "pdf_meta",
+     "title_confident": true
+    }
+   ],
+   "file": "data/2026-12-20.json"
+  },
+  {
    "date": "2026-12-13",
    "week": "2026-W50",
    "range": [
@@ -5635,7 +6559,7 @@
   }
  ],
  "title": "外資報告週摘",
- "updated": "2026-12-13T15:24:14+00:00",
- "updatedLabel": "12/13 23:24",
- "count": 19
+ "updated": "2026-12-20T15:45:22+00:00",
+ "updatedLabel": "12/20 23:45",
+ "count": 20
 }
