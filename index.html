@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>外資報告週摘</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Schibsted+Grotesk:wght@500;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800;900&family=Noto+Serif+TC:wght@900&family=Bodoni+Moda:opsz,wght@6..96,500&display=swap" rel="stylesheet">
 <style>
 /* KB 設計系統 v1（2026-12-01，比照「三庫合一晨報」；本站站色 翡翠綠 #00a86b）
    VOICE: 晨間交班單，結論先行，一句一件事
@@ -157,9 +157,14 @@ footer b{color:var(--muted)}
   .flab{flex-basis:38px}
 }
 </style>
+<link rel="stylesheet" href="stage.css?v=1"><link rel="stylesheet" href="skin.css?v=1"><meta name="theme-color" content="#00573a">
 </head>
 <body>
-<header><div class="wrap">
+<!-- 2026-12-30 改版：首屏「報告塔」。stage.css、stage.js 是共用鏡頭，scene.js 是造型，skin.css 是下半頁外觀 -->
+<section class="s-stage" aria-label="本週的外資報告"><div class="s-view k-hero" id="sview"><canvas role="img" aria-label="一座由報告疊成的塔。一片是一份報告，厚度是頁數，顏色是券商。捲到主題時，談那個主題的報告會抽出來。"></canvas></div>
+<div class="s-steps" id="steps"><div class="s-step" data-k="hero"><div class="s-top"><span class="s-mark">外資報告週摘</span><nav id="nav"></nav></div>
+<h2 class="s-h1" id="h1"><span>讀取中</span></h2><div class="s-ld"><p><span id="lead"></span><small id="date"></small></p><div class="s-big"><b class="s-n" id="big">—</b><span id="bigt">份報告</span></div></div></div></div></section>
+<header id="full"><div class="wrap">
   <div class="hd">
     <h1>外資報告週摘</h1>
     <span class="up" id="up"></span>
@@ -562,6 +567,10 @@ function tabs(which){
 
 function route(){
   const h = location.hash||"";
+  /* 讀單篇、交叉觀察、原句牆時收起首屏；回到列表就停在報告區 */
+  const rd = /^#\/(r|w|wall)/.test(h), was = document.documentElement.classList.contains("reading");
+  document.documentElement.classList.toggle("reading", rd);
+  if(!rd && (was || h.startsWith("#/t/"))) document.getElementById("full").scrollIntoView();
   if(h.startsWith("#/wall")){ tabs("wall"); return showWall(); }
   tabs("list");
   let m2 = h.match(/^#\/r\/([^/]+)\/(.+)$/);
@@ -575,5 +584,8 @@ function route(){
 
 boot();
 </script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="stage.js?v=1"></script>
+<script src="scene.js?v=1"></script>
 </body>
 </html>
