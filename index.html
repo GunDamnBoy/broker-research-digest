@@ -159,7 +159,7 @@ footer b{color:var(--muted)}
   .flab{flex-basis:38px}
 }
 </style>
-<link rel="stylesheet" href="stage.css?v=2"><link rel="stylesheet" href="skin.css?v=1"><meta name="theme-color" content="#00573a">
+<link rel="stylesheet" href="stage.css?v=2"><link rel="stylesheet" href="skin.css?v=2"><meta name="theme-color" content="#00573a">
 </head>
 <body>
 <!-- 2026-12-30 改版：首屏「報告塔」。stage.css、stage.js 是共用鏡頭，scene.js 是造型，skin.css 是下半頁外觀 -->
@@ -204,7 +204,8 @@ const S = { idx:null, weeks:{}, tags:new Set(), brokers:new Set(),
    留一個空殼而不是全部拿掉，是因為舊的 `data/*.json` 若有漏網的還會帶 `_`；
    它把那種情況原樣顯示出來 —— **看得見的舊資料，比被修飾過的舊資料好。**
    `title_source === "filename"` 的那幾筆會另外掛一個記號（見 card()）。 */
-const pretty = t => String(t??"").trim();
+/* 只清掉券商代碼後面的空冒號，例如 (688012.SS: )，其他字不動 */
+const pretty = t => String(t??"").replace(/\(([^():]+):\s*\)/g,"($1)").trim();
 const esc = s => String(s??"").replace(/[&<>"]/g, c =>
   ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 // 行內版：`watch` 與 `notes` 是一行一條的字串，但**它們一樣是我們寫的 Markdown**。
@@ -554,8 +555,8 @@ async function showWeek(date){
     <div class="body">${md(d.crosscut||"本週無。")}</div>
     ${(d.watch||[]).length?`<h2 style="font-size:16px">接下來看什麼</h2>
       <div class="body"><ol>${d.watch.map(x=>`<li>${mdi(x)}</li>`).join("")}</ol></div>`:""}
-    ${(d.notes||[]).length?`<h2 style="font-size:16px">本期附註</h2>
-      <div class="body"><ul>${d.notes.map(x=>`<li>${mdi(x)}</li>`).join("")}</ul></div>`:""}
+    ${(d.notes||[]).length?`<details style="margin-top:28px"><summary style="cursor:pointer;min-height:44px">本期附註（維護用）</summary>
+      <div class="body"><ul>${d.notes.map(x=>`<li>${mdi(x)}</li>`).join("")}</ul></div></details>`:""}
    </article>`;
   document.getElementById("bk").onclick=()=>{ location.hash=""; };
   window.scrollTo(0,0);

@@ -9,3 +9,8 @@ header{background:linear-gradient(#00a86b,#00b877);color:#002417}.hd{padding-top
 .filters{padding-top:40px}.chip{border-width:1px}.week-sep{margin-top:76px;border:0}.week-sep h2{font-size:clamp(28px,3.1vw,50px)}
 .card{border:0;border-top:1.5px solid var(--ink);padding:20px 0 28px;margin:0}.card:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}.card h3{font-size:clamp(20px,1.9vw,30px);line-height:1.4;max-width:34em}.hl{font-size:16px;max-width:52em}.bk{background:none;color:var(--ink);padding:0}.tg span{background:none;padding:0;margin-right:10px}
 article{border:0;padding:0}article h1{font-size:clamp(28px,3.9vw,60px);line-height:1.22;margin:18px 0 22px}.body h2{font-size:clamp(24px,2.4vw,38px);margin-top:56px;padding-top:20px}.body h3{font-size:22px;border:0;padding:0}.body p{font-size:17px;line-height:1.9;max-width:44em}.body ul,.body ol{max-width:44em;font-size:16.5px}.st{border:0;border-top:1px solid var(--rule);padding:18px 0;margin:0}.st .en{font-style:normal;max-width:52em}.st .zh{font-size:17px;max-width:44em}.th-grp h2{font-size:28px}.th-grp{margin-top:56px}
+
+.s-l{text-shadow:0 0 2px rgba(0,45,28,.95),0 0 10px rgba(0,45,28,.9),0 0 18px rgba(0,45,28,.7)}
+.week-sep h2{white-space:nowrap}
+/* 手機版原句：表格改成一句一塊，原文在上、中譯在下 */
+@media(max-width:640px){.qt,.qt tbody,.qt tr,.qt td{display:block;width:auto}.qt tr:first-child{display:none}.qt tr{border-bottom:1px solid var(--rule);padding:14px 0}.qt td,.qt td.th{border:0;padding:2px 0;white-space:normal;font-size:15px;line-height:1.7}.qt td.pg{text-align:left;font-size:13px}.qt td.pg:not(:empty)::before{content:"第 "}.qt td.pg:not(:empty)::after{content:" 頁"}}
